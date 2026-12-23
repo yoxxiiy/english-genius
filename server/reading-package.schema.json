@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GradedReadingPackage",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "article",
+    "vocabulary_targets",
+    "intensive_reading_breakdown",
+    "simulated_qa"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target_level",
+        "ielts_equivalent",
+        "topic",
+        "word_count",
+        "average_sentence_length"
+      ],
+      "properties": {
+        "target_level": {
+          "type": "string",
+          "enum": [
+            "A2",
+            "B1",
+            "B2",
+            "C1"
+          ]
+        },
+        "ielts_equivalent": {
+          "type": "null"
+        },
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "word_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "average_sentence_length": {
+          "type": "number",
+          "minimum": 1
+        }
+      }
+    },
+    "article": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "content"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "vocabulary_targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "word",
+          "phonetic",
+          "cefr_level",
+          "pos",
+          "definition_zh",
+          "in_context_sentence",
+          "collocation"
+        ],
+        "properties": {
+          "word": {
+            "type": "string",
+            "minLength": 1
+          },
+          "phonetic": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cefr_level": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pos": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition_zh": {
+            "type": "string",
+            "minLength": 1
+          },
+          "in_context_sentence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "collocation": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "intensive_reading_breakdown": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sentence_id",
+          "sentence_text",
+          "translation_zh",
+          "grammar_analysis"
+        ],
+        "properties": {
+          "sentence_id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sentence_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "translation_zh": {
+            "type": "string",
+            "minLength": 1
+          },
+          "grammar_analysis": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "sentence_pattern",
+              "clause_breakdown",
+              "key_structures"
+            ],
+            "properties": {
+              "sentence_pattern": {
+                "type": "string",
+                "minLength": 1
+              },
+              "clause_breakdown": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "clause",
+                    "role"
+                  ],
+                  "properties": {
+                    "clause": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "role": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              },
+              "key_structures": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "simulated_qa": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "user_query",
+        "assistant_reply"
+      ],
+      "properties": {
+        "user_query": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assistant_reply": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        }
+      }
+    }
+  }
+}

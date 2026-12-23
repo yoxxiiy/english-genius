@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>英语小天才</title><script src="data/vocabulary-data.js"></script></head><body>
+<div id="lexicon-integration-preview">
+  <style>
+    #lexicon-integration-preview{--lx-page:light-dark(#f6f7fb,#191b25);--lx-panel:light-dark(#fff,#222430);--lx-text:light-dark(#20263a,#ececf5);--lx-muted:light-dark(#747b8e,#b3b8c9);--lx-line:light-dark(#e7e9f1,#3c3e4d);--lx-accent:light-dark(#6558d3,#b6acff);--lx-soft:light-dark(#efedff,#37314f);--lx-button:light-dark(#665bd3,#b6acff);--lx-button-text:light-dark(#fff,#211a40);--lx-mark:light-dark(#fff0c6,#554729);color:var(--lx-text);background:var(--lx-page);font:14px/1.6 Inter,system-ui,"Segoe UI",sans-serif;border-radius:18px;overflow:hidden;color-scheme:light dark}
+    #lexicon-integration-preview *{box-sizing:border-box}#lexicon-integration-preview [hidden]{display:none!important}#lexicon-integration-preview button,#lexicon-integration-preview select,#lexicon-integration-preview input{font:inherit;color:inherit}#lexicon-integration-preview h1,#lexicon-integration-preview h2,#lexicon-integration-preview h3,#lexicon-integration-preview p{margin:0}#lexicon-integration-preview button{border:1px solid var(--lx-line);border-radius:9px;background:var(--lx-panel);padding:8px 13px}#lexicon-integration-preview button:disabled{opacity:.5;cursor:default}#lexicon-integration-preview button[aria-pressed="true"]{color:var(--lx-accent);background:var(--lx-soft);border-color:var(--lx-accent)}#lexicon-integration-preview .lx-primary{background:var(--lx-button);color:var(--lx-button-text);border-color:transparent}#lexicon-integration-preview .lx-header{padding:18px 110px 18px 24px;background:var(--lx-panel);border-bottom:1px solid var(--lx-line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}#lexicon-integration-preview .lx-brand{display:flex;align-items:center;gap:10px;font-weight:500}#lexicon-integration-preview .lx-logo{border-radius:9px;width:31px;height:31px;background:var(--lx-button);color:var(--lx-button-text);display:grid;place-items:center}#lexicon-integration-preview .lx-tabs{display:flex;gap:5px}#lexicon-integration-preview .lx-tabs button{border-color:transparent;background:transparent}#lexicon-integration-preview .lx-tabs button[aria-pressed="true"]{background:var(--lx-soft)}#lexicon-integration-preview .lx-preview{padding:8px 24px;color:var(--lx-muted);font-size:12px;border-bottom:1px solid var(--lx-line)}#lexicon-integration-preview .lx-main{padding:24px;min-height:540px}#lexicon-integration-preview .lx-subnav{display:flex;gap:14px;margin-bottom:22px;border-bottom:1px solid var(--lx-line)}#lexicon-integration-preview .lx-subnav button{background:transparent;border:0;border-radius:0;padding:4px 2px 12px;color:var(--lx-muted)}#lexicon-integration-preview .lx-subnav button[aria-pressed="true"]{color:var(--lx-accent);border-bottom:2px solid var(--lx-accent)}#lexicon-integration-preview .lx-line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}#lexicon-integration-preview .lx-muted{color:var(--lx-muted);font-size:12px}#lexicon-integration-preview .lx-switch{display:flex;gap:6px;flex-wrap:wrap}#lexicon-integration-preview .lx-books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0}#lexicon-integration-preview .lx-book{background:var(--lx-panel);border:1px solid var(--lx-line);border-radius:13px;padding:18px;min-width:0}#lexicon-integration-preview .lx-book[data-selected="true"]{border-color:var(--lx-accent)}#lexicon-integration-preview .lx-cover{height:93px;border-radius:9px;background:var(--lx-soft);color:var(--lx-accent);padding:14px 16px;display:flex;flex-direction:column;justify-content:center;margin-bottom:14px}#lexicon-integration-preview .lx-cover strong{font-size:23px;letter-spacing:.03em;font-weight:500}#lexicon-integration-preview .lx-cover small{font-size:10px;letter-spacing:.12em}#lexicon-integration-preview .lx-book h3{font-size:15px;font-weight:500}#lexicon-integration-preview .lx-book button{width:100%;margin-top:14px}#lexicon-integration-preview .lx-selected{padding:18px;background:var(--lx-panel);border:1px solid var(--lx-line);border-radius:13px}#lexicon-integration-preview .lx-selected h3{font-size:15px;font-weight:500}#lexicon-integration-preview .lx-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}#lexicon-integration-preview .lx-inventory{margin-top:16px;border-top:1px solid var(--lx-line);padding-top:12px}#lexicon-integration-preview .lx-inventory summary{color:var(--lx-muted);font-size:12px}#lexicon-integration-preview .lx-entry{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--lx-line);font-size:12px}#lexicon-integration-preview .lx-entry strong{font-weight:500}#lexicon-integration-preview .lx-flash{max-width:590px;margin:25px auto 0;background:var(--lx-panel);border:1px solid var(--lx-line);border-radius:15px;padding:24px;min-height:350px;display:flex;flex-direction:column;justify-content:space-between}#lexicon-integration-preview .lx-word{font-size:42px;text-align:center;letter-spacing:-1px;padding:54px 0;font-weight:400;overflow-wrap:anywhere}#lexicon-integration-preview .lx-ratings{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}#lexicon-integration-preview .lx-empty{text-align:center;padding:65px 15px}#lexicon-integration-preview .lx-empty h2{font-size:22px;font-weight:500}#lexicon-integration-preview .lx-tick{font-size:28px;color:var(--lx-accent);margin-bottom:12px}#lexicon-integration-preview .lx-read-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:16px;margin-top:18px;align-items:start}#lexicon-integration-preview .lx-paper,#lexicon-integration-preview .lx-analysis{padding:22px;background:var(--lx-panel);border:1px solid var(--lx-line);border-radius:14px}#lexicon-integration-preview .lx-paper h2{font-size:23px;font-weight:500;line-height:1.35;margin:12px 0 9px}#lexicon-integration-preview .lx-article{margin-top:24px;font:18px/2 Georgia,serif}#lexicon-integration-preview .lx-article p{margin-bottom:15px}#lexicon-integration-preview .lx-article button{font:inherit;display:inline;background:transparent;color:inherit;border:0;border-radius:3px;padding:0;line-height:inherit}#lexicon-integration-preview .lx-article button:hover{background:var(--lx-soft)}#lexicon-integration-preview .lx-article button[data-marked="true"]{background:var(--lx-mark)}#lexicon-integration-preview .lx-article button[data-target="true"]{text-decoration:underline dotted;color:var(--lx-accent);text-underline-offset:4px}#lexicon-integration-preview .lx-analysis h3{font-weight:500;font-size:14px;margin-bottom:12px}#lexicon-integration-preview .lx-translation{padding:12px;background:var(--lx-soft);border-radius:9px;font-size:13px;margin:13px 0}#lexicon-integration-preview .lx-analysis blockquote{font:17px/1.6 Georgia,serif;margin:0}#lexicon-integration-preview .lx-note{margin-top:16px;padding-top:12px;border-top:1px solid var(--lx-line);color:var(--lx-muted);font-size:12px}#lexicon-integration-preview .lx-pill{font-size:11px;color:var(--lx-accent);background:var(--lx-soft);padding:4px 8px;border-radius:20px}#lexicon-integration-preview .lx-profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}#lexicon-integration-preview .lx-profile{padding:24px;background:var(--lx-panel);border:1px solid var(--lx-line);border-radius:14px}#lexicon-integration-preview .lx-profile h3{font-size:12px;font-weight:500;color:var(--lx-muted);margin-bottom:12px}#lexicon-integration-preview .lx-level{font-size:44px;line-height:1.2;margin-bottom:8px}#lexicon-integration-preview .lx-stat-row{padding:13px 0;border-bottom:1px solid var(--lx-line);display:flex;justify-content:space-between;gap:14px}#lexicon-integration-preview .lx-stat-row:last-child{border:0}#lexicon-integration-preview .lx-flow{margin-top:18px;font-size:12px;color:var(--lx-muted)}#lexicon-integration-preview input{border:1px solid var(--lx-line);background:var(--lx-panel);border-radius:7px;padding:4px 7px;width:60px;text-align:center}#lexicon-integration-preview #lx-status{min-height:24px;color:var(--lx-accent);font-size:12px;margin-top:14px}#lexicon-integration-preview .lx-space{height:16px}
+    @media(max-width:700px){#lexicon-integration-preview .lx-books{grid-template-columns:1fr}#lexicon-integration-preview .lx-cover{height:65px}#lexicon-integration-preview .lx-read-grid,#lexicon-integration-preview .lx-profile-grid{grid-template-columns:1fr}#lexicon-integration-preview .lx-main{padding:18px}#lexicon-integration-preview .lx-header{padding-left:18px}#lexicon-integration-preview .lx-flash{padding:18px}#lexicon-integration-preview .lx-entry{grid-template-columns:1fr 1.3fr}#lexicon-integration-preview .lx-entry .lx-phonetic{display:none}}
+    #lexicon-integration-preview .lx-main{min-height:0}
+    #lexicon-integration-preview .lx-level{font-size:32px;font-weight:600}
+    #lexicon-integration-preview .lx-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:9px;margin:16px 0}
+    #lexicon-integration-preview .lx-list label{display:flex;align-items:center;gap:10px;border:1px solid var(--lx-line);padding:10px;border-radius:10px;min-height:56px}
+    #lexicon-integration-preview .lx-list label:has(:checked){background:var(--lx-soft);border-color:var(--lx-accent)}
+    #lexicon-integration-preview input[type=checkbox]{width:17px;height:17px;accent-color:var(--lx-button)}
+    #lexicon-integration-preview .lx-list small{display:block;color:var(--lx-muted)}
+    #lexicon-integration-preview .lx-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:12px;margin-top:12px;line-height:24px}
+    #lexicon-integration-preview .lx-cal strong{border-radius:8px;background:var(--lx-soft);color:var(--lx-accent)}
+    #lexicon-integration-preview .lx-choice{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:22px 0}
+    #lexicon-integration-preview .lx-choice button{min-height:50px}
+    #lexicon-integration-preview .lx-books{grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));gap:10px;margin:16px 0}
+    #lexicon-integration-preview .lx-books button{text-align:left;padding:16px;border-radius:12px}
+    #lexicon-integration-preview .lx-books button:hover{border-color:var(--lx-accent)}
+    #lexicon-integration-preview .lx-books strong{display:block;font-size:16px;margin:8px 0 4px}
+    #lexicon-integration-preview .lx-books small{color:var(--lx-muted)}
+    #lexicon-integration-preview .lx-books b{display:block;font:italic 22px Georgia;color:var(--lx-accent)}
+    #lexicon-integration-preview .lx-flash .lx-word{font-size:clamp(26px,6vw,42px)}
+    #lexicon-integration-preview .lx-ratings button{padding-inline:3px}
+    @media(max-width:480px){#lexicon-integration-preview .lx-books{grid-template-columns:1fr 1fr}#lexicon-integration-preview .lx-books button{padding:10px}#lexicon-integration-preview .lx-profile{padding:15px}}
+    #lexicon-integration-preview .lx-guide summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;list-style:none;margin-bottom:10px}
+    #lexicon-integration-preview .lx-guide summary::-webkit-details-marker{display:none}
+    #lexicon-integration-preview .lx-guide summary .lx-level{margin:0}
+    #lexicon-integration-preview .lx-guide summary small{padding:5px 10px;border-radius:8px;color:var(--lx-accent);background:var(--lx-soft);font-size:13px}
+    #lexicon-integration-preview .lx-guide summary small:after{content:' ⌄'}
+    #lexicon-integration-preview .lx-guide[open] summary small:after{content:' ⌃'}
+    #lexicon-integration-preview #lx-scale{border:1px solid var(--lx-line);border-radius:12px;margin:12px 0;padding:6px}
+    #lexicon-integration-preview #lx-scale div{padding:8px;border-radius:8px;font-size:13px}
+    #lexicon-integration-preview #lx-scale div[aria-current=true]{background:var(--lx-soft);color:var(--lx-accent)}
+    #lexicon-integration-preview .lx-profile-grid{align-items:start}
+    #lexicon-integration-preview .lx-main{height:672px;overflow-y:auto;scrollbar-gutter:stable;overflow-wrap:anywhere}
+    #lexicon-integration-preview :is(#lx-paper-scroll,#lx-explain-scroll,#lx-test,.lx-article){min-height:0;min-width:0}
+    #lexicon-integration-preview :is(#lx-paper-scroll,#lx-explain-scroll,#lx-test,#lx-test>.lx-article){overflow-y:auto;scrollbar-gutter:stable;scrollbar-width:thin}
+    #lexicon-integration-preview .lx-read-grid{height:auto;grid-template-columns:minmax(0,1fr) 306px;align-items:start;grid-template-rows:auto}
+    #lexicon-integration-preview .lx-paper{display:grid;grid-template-rows:minmax(0,1fr) auto;padding:18px}
+    #lexicon-integration-preview #lx-paper-scroll{padding-right:6px}
+    #lexicon-integration-preview #lx-stage-hint{height:58px;overflow:auto;margin-top:6px}
+    #lexicon-integration-preview .lx-read-grid aside{min-height:0;min-width:0}
+    #lexicon-integration-preview #lx-precision{height:auto;display:grid;grid-template-rows:auto;gap:12px;min-width:0}
+    #lexicon-integration-preview #lx-precision>.lx-actions{flex-wrap:wrap;align-items:start;margin:0!important}
+    #lexicon-integration-preview #lx-precision button{padding:7px 9px;font-size:13px}
+    #lexicon-integration-preview #lx-precision>.lx-analysis{padding:12px}
+    #lexicon-integration-preview #lx-precision>.lx-sentence-analysis{display:grid;grid-template-rows:auto auto auto;min-width:0}
+    #lexicon-integration-preview #lx-precision .lx-analysis h3{margin-bottom:6px}
+    #lexicon-integration-preview #lx-precision .lx-analysis .lx-actions{margin-top:6px;align-items:center;justify-content:space-between}
+    #lexicon-integration-preview #lx-test{height:570px;display:grid;grid-template-rows:40px minmax(110px,1fr) 88px 150px 46px;align-items:center;justify-items:start}
+    #lexicon-integration-preview #lx-test>:is(.lx-choice,.lx-word,.lx-article,.lx-translation){width:100%;margin:0}
+    #lexicon-integration-preview #lx-test>.lx-article{max-height:100%;padding-right:10px}
+    #lexicon-integration-preview #lx-test>.lx-choice{grid-template-columns:1fr 1fr;grid-auto-rows:46px;max-height:150px;overflow:auto}
+    #lexicon-integration-preview #lx-test>.lx-choice button{overflow:auto;line-height:1.25}
+    #lexicon-integration-preview #lx-test>.lx-word{padding:0}
+    #lexicon-integration-preview #lx-test>.lx-translation{max-height:84px;overflow:auto}
+    @media(max-width:700px){
+      #lexicon-integration-preview .lx-main{height:650px;padding:12px}
+      #lexicon-integration-preview .lx-read-grid{height:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:10px;margin-top:10px}
+      #lexicon-integration-preview .lx-paper{padding:12px}
+      #lexicon-integration-preview #lx-test{padding:12px;grid-template-rows:48px minmax(110px,1fr) 84px 166px 46px}
+      #lexicon-integration-preview #lx-test>.lx-choice{grid-auto-rows:76px}
+      #lexicon-integration-preview #lx-test>.lx-choice button{padding:4px}
+      #lexicon-integration-preview #lx-precision>.lx-actions button{padding-inline:4px;font-size:12px}
+    }
+    #lexicon-integration-preview #lx-overview .lx-stat-row{align-items:center;padding:20px 0;flex-wrap:wrap;gap:5px 12px}
+    #lexicon-integration-preview #lx-overview strong{color:var(--lx-accent);font-size:23px;font-weight:550;font-variant-numeric:tabular-nums}
+    #lexicon-integration-preview #lx-overview .lx-stat-row:last-child{padding-bottom:6px}
+    #lexicon-integration-preview #lx-home{max-width:940px;margin:12px auto}
+    #lexicon-integration-preview #lx-home .lx-profile-grid{align-items:stretch;gap:18px}
+    #lexicon-integration-preview #lx-home .lx-profile{padding:26px;border-radius:18px;min-width:0}
+    #lexicon-integration-preview #lx-home h3{font-size:19px;letter-spacing:-.45px;color:var(--lx-text);font-weight:600;margin-bottom:18px}
+    #lexicon-integration-preview #lx-overview .lx-stat-row{font-size:14px;color:var(--lx-muted);padding:16px 0;align-items:baseline}
+    #lexicon-integration-preview #lx-overview strong{font-weight:500;font-size:22px;letter-spacing:-.5px;color:var(--lx-text)}
+    #lexicon-integration-preview #lx-home .lx-guide summary{justify-content:space-between;margin:26px 0 16px}
+    #lexicon-integration-preview #lx-level{color:var(--lx-accent);letter-spacing:-1px;font-size:42px}
+    #lexicon-integration-preview #lx-level[data-empty=true]{font-size:26px;font-weight:500}
+    #lexicon-integration-preview #lx-home #lx-scale{max-height:210px;overflow-y:auto}
+    #lexicon-integration-preview #lx-home #lx-go-learning{margin-top:10px}
+    #lexicon-integration-preview #lx-options{margin-top:18px}
+    #lexicon-integration-preview #lx-options button{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:24px 26px;min-height:112px;border-radius:18px;gap:8px}
+    #lexicon-integration-preview #lx-options button:first-child{background:var(--lx-soft);border-color:transparent;color:var(--lx-accent)}
+    #lexicon-integration-preview #lx-options button:hover{border-color:var(--lx-accent)}
+    #lexicon-integration-preview #lx-options strong{font-size:18px;font-weight:500}
+    #lexicon-integration-preview #lx-options span{font-size:23px}
+    @media(max-width:700px){
+      #lexicon-integration-preview #lx-home{margin:0}
+      #lexicon-integration-preview #lx-home .lx-profile-grid{gap:10px}
+      #lexicon-integration-preview #lx-home .lx-profile{padding:16px 18px}
+      #lexicon-integration-preview #lx-home h3{margin-bottom:6px;font-size:17px}
+      #lexicon-integration-preview #lx-home .lx-guide summary{margin:10px 0}
+      #lexicon-integration-preview #lx-overview .lx-stat-row{padding:8px 0}
+      #lexicon-integration-preview #lx-options{margin-top:10px}
+      #lexicon-integration-preview #lx-options button{min-height:62px;padding:14px 18px}
+    }
+    #lexicon-integration-preview #lx-time-summary{display:flex;align-items:center;justify-content:space-between;list-style:none;color:var(--lx-muted);padding-top:16px;gap:6px;flex-wrap:wrap}
+    #lexicon-integration-preview #lx-time-summary::-webkit-details-marker{display:none}
+    #lexicon-integration-preview #lx-time-summary span::after{content:' ⌄'}
+    #lexicon-integration-preview details[open] #lx-time-summary span::after{content:' ⌃'}
+    #lexicon-integration-preview #lx-calendar{grid-template-rows:repeat(7,30px);gap:2px}
+    #lexicon-integration-preview #lx-calendar button{padding:0;border-color:transparent;font-size:12px;position:relative}
+    #lexicon-integration-preview #lx-calendar button[data-used=true]::after{content:'';position:absolute;bottom:1px;left:45%;width:4px;height:4px;border-radius:50%;background:var(--lx-accent)}
+  </style>
+  <header class="lx-header"><div class="lx-brand"><span class="lx-logo">E</span>英语小天才</div><nav class="lx-tabs" aria-label="主要页面"><button class="cursor-interaction" type="button" data-main="mine" aria-pressed="true">我的</button><button class="cursor-interaction" type="button" data-main="learn" disabled aria-pressed="false">学习</button></nav></header>
+  <main class="lx-main">
+    <section id="lx-mine">
+      <div id="lx-test" class="lx-profile" hidden></div>
+      <div id="lx-home">
+      <div class="lx-profile-grid">
+        <section class="lx-profile">
+          <h3>English Level</h3>
+          <details class="lx-guide" id="lx-guide">
+            <summary class="cursor-interaction" aria-label="查看 CEFR 等级说明"><span class="lx-level" id="lx-level">Not assessed</span><small>CEFR</small></summary>
+            <div id="lx-feedback" class="lx-translation" hidden></div>
+            <div id="lx-scale"></div>
+          </details>
+          <section id="lx-tracking" class="lx-translation" aria-label="动态难度追踪"><h3>动态难度追踪 · 试验</h3><p id="lx-track-levels"></p><p id="lx-track-next"></p><div id="lx-track-history"></div><p class="lx-muted">规则未经校准，理解题答案可能由模型生成且未经审核；不能证明文章适配，也不是正式等级。</p></section>
+          <button id="lx-go-learning" class="lx-primary cursor-interaction" hidden>Go to Learning →</button>
+        </section>
+        <section class="lx-profile" id="lx-overview">
+          <h3>Learning Overview</h3>
+          <div class="lx-stat-row"><span>Articles Read</span><strong id="lx-stat-reading">0</strong></div>
+          <div class="lx-stat-row"><span>Words Studied</span><strong id="lx-stat-words">0</strong></div>
+          <details id="lx-time-details">
+            <summary id="lx-time-summary" class="cursor-interaction"><span>Total Time</span><strong id="lx-stat-time">0h 00m</strong></summary>
+            <div class="lx-line" style="margin-top:14px"><button id="lx-prev-month" class="cursor-interaction" aria-label="上个月">‹</button><span id="lx-month"></span><button id="lx-next-month" class="cursor-interaction" aria-label="下个月">›</button></div>
+            <div class="lx-cal" id="lx-calendar"></div>
+            <div class="lx-line" style="margin-top:12px"><span class="lx-muted" id="lx-day"></span><span id="lx-day-time"></span></div>
+          </details>
+        </section>
+      </div>
+      <div class="lx-profile-grid" id="lx-options">
+        <button id="lx-test-start" class="cursor-interaction"><strong>快速评估</strong><span aria-hidden="true">→</span></button>
+        <button id="lx-deep" class="cursor-interaction"><strong id="lx-deep-label">深度评估</strong><span aria-hidden="true">→</span></button>
+      </div>
+      <details><summary>导出评估交接数据</summary><p>复制或下载 JSON；包含评估与标记生词，请自行决定是否分享。</p><button id="lx-export" type="button">生成交接数据</button><button id="lx-download-record" type="button">下载 记录.json</button><textarea id="lx-export-data" rows="8" style="width:100%" aria-label="评估交接数据"></textarea></details>
+      <details><summary>本地运行记录</summary><p>仅记录事件代码与时间，不含文章、问题或凭据；最近 100 条，保存在当前浏览器。</p><button id="lx-diagnostics-button" type="button">查看记录</button><textarea id="lx-diagnostics" rows="6" style="width:100%" aria-label="本地运行记录"></textarea></details>
+      </div>
+    </section>
+    <section id="lx-learn" hidden>
+      <nav class="lx-subnav" aria-label="学习空间"><button type="button" class="cursor-interaction" data-view="reading" aria-pressed="false">今日阅读</button><button type="button" class="cursor-interaction" data-view="vocabulary" aria-pressed="true">词汇学习</button></nav>
+      <section id="lx-vocabulary">
+        <div class="lx-actions"><button id="lx-due-review" type="button">复习到期词汇</button><span id="lx-due-count" class="lx-muted"></span></div>
+        <div class="lx-line"><div class="lx-switch" aria-label="词汇来源"><button class="cursor-interaction" type="button" data-source="reading" aria-pressed="false">阅读生词 <span id="lx-reading-badge">0</span></button><button class="cursor-interaction" type="button" data-source="book" aria-pressed="true">词书学习</button></div><span id="lx-selected-label" class="lx-muted">选择一本词书</span></div>
+        <div id="lx-book-picker"><div class="lx-books" id="lx-books"></div><p class="lx-muted">词库来自 <a href="https://github.com/openlanguageprofiles/olp-en-cefrj" target="_blank" rel="noopener noreferrer">CEFR-J 与 Octanove</a>。A1–B2 © Yukio Tono / Tokyo University of Foreign Studies，使用需署名。C1–C2 © Octanove Labs，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>。已转换并按词形与等级合并词性。<a href="data/SOURCES.md" target="_blank" rel="noopener noreferrer">来源与使用条款</a>。等级仅作词汇参考。</p>
+          <div class="lx-selected" id="lx-book-selected" hidden>
+            <div class="lx-line"><button class="cursor-interaction" id="lx-shelf">← 全部词书</button><h3 id="lx-book-name"></h3><span class="lx-pill" id="lx-book-summary" aria-live="polite"></span></div>
+            <label class="lx-muted" for="lx-word-search">搜索词汇</label><input id="lx-word-search" type="search" placeholder="输入英文单词" style="width:100%;text-align:left;padding:10px;margin-top:8px">
+            <div id="lx-entries" class="lx-list"></div>
+            <div class="lx-line"><button id="lx-previous" type="button">上一页</button><span id="lx-page-label" class="lx-muted"></span><button id="lx-next" type="button">下一页</button></div>
+            <div class="lx-line"><div class="lx-switch"><button id="lx-all" class="cursor-interaction">选择本页</button><button id="lx-none" class="cursor-interaction">清空选择</button></div><button class="lx-primary cursor-interaction" id="lx-start-book">开始学习 →</button></div>
+            <p class="lx-note" id="lx-policy-note"></p>
+          </div></div>
+        <div id="lx-flash-wrap" hidden><div class="lx-line lx-space"></div><button class="cursor-interaction" type="button" id="lx-back-books">← 选择词书</button><section class="lx-flash"><div class="lx-line"><button class="cursor-interaction" id="lx-skip">今日跳过 ↷</button></div><div class="lx-line"><span class="lx-muted" id="lx-card-source"></span><span class="lx-muted" id="lx-card-count"></span></div><div class="lx-word" id="lx-active-word"></div><div class="lx-ratings"><button type="button" class="lx-primary cursor-interaction" data-rating="know">认识</button><button type="button" class="cursor-interaction" data-rating="fuzzy">模糊</button><button type="button" class="cursor-interaction" data-rating="forgot">忘记</button></div></section></div>
+        <div class="lx-empty" id="lx-vocab-empty" hidden><h2 id="lx-empty-title">暂无待学词汇</h2><p class="lx-muted" id="lx-empty-copy"></p><div class="lx-actions" style="justify-content:center"><button type="button" class="cursor-interaction" id="lx-empty-action">去今日阅读</button></div></div>
+      </section>
+      <section id="lx-reading" hidden>
+        <details><summary>导入模型文章（试验）</summary><p>粘贴包含 request 和 article 的 JSON。系统检查后仍须人工核查；模型未连接，原有文章仍为示例。</p><textarea id="lx-import-data" rows="8" style="width:100%" aria-label="文章交接 JSON"></textarea><button id="lx-import-article" type="button">检查并导入</button><p id="lx-import-result" role="status"></p><div id="lx-import-history"></div></details>
+        <div class="lx-line"><div class="lx-line"><span class="lx-pill" id="lx-reading-book-label">通用阅读</span><button type="button" class="cursor-interaction" id="lx-change-reading-book">去选词书</button></div><label class="lx-muted">每日篇数 <input type="number" min="1" step="1" id="lx-goal" value="1" aria-label="每日篇数"> <span id="lx-progress">已完成 0 / 1 篇</span></label></div>
+        <div class="lx-read-grid"><article class="lx-paper"><div id="lx-paper-scroll" aria-label="文章正文"><span class="lx-muted" id="lx-difficulty">分级短文</span><h2 id="lx-reading-title"></h2><p class="lx-muted" id="lx-reading-deck"></p><div class="lx-article" id="lx-article"></div></div><p class="lx-note" id="lx-stage-hint">单击生词加入学习，双击取消；虚线标出词书中的候选词。</p></article><aside><div id="lx-autonomous"><button type="button" class="lx-primary cursor-interaction" id="lx-enter-precision">进入精读 →</button><p class="lx-note" id="lx-marked-summary">已标记 0 个生词</p></div><div id="lx-precision" hidden><div class="lx-actions" style="margin:0 0 12px"><button type="button" class="cursor-interaction" id="lx-return-words">← 返回生词</button><button type="button" class="lx-primary cursor-interaction" id="lx-complete-article">精读完成 →</button></div><section id="lx-comprehension" class="lx-analysis" hidden><h3>理解练习（模型生成，答案未经审核）</h3><div id="lx-comprehension-items"></div><label>难度反馈 <select id="lx-reader-difficulty"><option value="">请选择</option><option value="easy">容易</option><option value="ok">合适</option><option value="hard">困难</option></select></label></section><section class="lx-analysis lx-sentence-analysis"><h3>句子精读</h3><div id="lx-explain-scroll" aria-label="句子翻译与语法"><blockquote id="lx-sentence-original"></blockquote><div class="lx-translation" id="lx-translation"></div><div class="lx-muted" id="lx-grammar"></div></div><div class="lx-actions"><button type="button" class="cursor-interaction" id="lx-prev-sentence" aria-label="上一句">←</button><span class="lx-muted" id="lx-sentence-position"></span><button type="button" class="cursor-interaction" id="lx-next-sentence" aria-label="下一句">→</button></div></section>
+          </div><div class="lx-analysis lx-empty" id="lx-reading-done" hidden><div class="lx-tick">✓</div><h2>今日学习已完成</h2><p class="lx-muted">标记的生词已加入词汇学习</p><div class="lx-actions"><button type="button" class="lx-primary cursor-interaction" id="lx-start-reading-words">开始词汇学习 →</button></div></div></aside></div>
+      </section>
+    </section>
+    <div id="lx-status" role="status" aria-live="polite"></div>
+  </main>
+  <script>
+/* Local reading placement question bank. No external requests. */
+(function (global) {
+  'use strict';
+  const levels = ['A1', 'A2', 'B1', 'B2', 'C1'];
+  const dimensions = ['词汇', '语法', '阅读理解', '语境推断'];
+  // Correct option is always the index at the end of a row.
+  // These are original teaching items, not official CEFR or IELTS questions.
+  const rows = [
+    ['A1','词汇','What does “apple” mean?',['苹果','椅子','小狗','书包'],0],
+    ['A1','词汇','What does “blue” mean?',['红色','蓝色','绿色','黑色'],1],
+    ['A1','语法','She ___ a student.',['am','is','are','be'],1],
+    ['A1','语法','I ___ two cats.',['has','having','have','is'],2],
+    ['A1','阅读理解','Mia has a red bag. Her brother has a blue bag. What color is Mia’s bag?',['红色','蓝色','绿色','黄色'],0],
+    ['A1','阅读理解','Sam eats an egg for breakfast. What does Sam eat?',['面包','米饭','鸡蛋','苹果'],2],
+    ['A1','语境推断','It is raining. Take your umbrella. What is an umbrella?',['雨伞','帽子','手套','水杯'],0],
+    ['A1','语境推断','The water is hot. Do not touch it. What does “hot” mean here?',['冷的','热的','干净的','深的'],1],
+    ['A2','词汇','What does “borrow” mean?',['借入','归还','出售','寻找'],0],
+    ['A2','词汇','What does “quiet” mean?',['拥挤的','安静的','便宜的','明亮的'],1],
+    ['A2','语法','Yesterday, I ___ my friend at the station.',['meet','meets','met','meeting'],2],
+    ['A2','语法','There are ___ books on the table.',['some','much','a','an'],0],
+    ['A2','阅读理解','The library closes at five. Anna arrives at four and reads for thirty minutes. When does she leave?',['四点半','五点半','三点半','五点'],0],
+    ['A2','阅读理解','David usually walks to work. Today it is raining, so he takes a bus. How does he travel today?',['骑车','步行','开车','乘公共汽车'],3],
+    ['A2','语境推断','The shop is closed today. We can come back tomorrow. What does “closed” mean?',['正在营业','已关门','很拥挤','很远'],1],
+    ['A2','语境推断','Lily was hungry, so she made a sandwich. Why did she make it?',['她觉得冷','她要出门','她饿了','她想睡觉'],2],
+    ['B1','词汇','What does “improve” mean?',['改善','拒绝','比较','忘记'],0],
+    ['B1','词汇','What does “opportunity” mean?',['结果','机会','困难','承诺'],1],
+    ['B1','语法','If it rains tomorrow, we ___ at home.',['stayed','staying','will stay','have stayed'],2],
+    ['B1','语法','The book ___ I borrowed from the library is interesting.',['who','which','where','whose'],1],
+    ['B1','阅读理解','Nora planned to take the train, but it was cancelled. She shared a taxi with a colleague and arrived on time. How did Nora reach her destination?',['坐火车','和同事拼出租车','步行','乘飞机'],1],
+    ['B1','阅读理解','A school garden gives students a place to grow vegetables. Teachers also use it to explain how plants develop. What is one use of the garden?',['停放自行车','教授植物生长','举办音乐会','养宠物'],1],
+    ['B1','语境推断','The task was challenging, but after several attempts Maya completed it. “Challenging” most nearly means:',['difficult','boring','quick','unnecessary'],0],
+    ['B1','语境推断','Ben set a reminder because he often forgot meetings. What was the reminder for?',['取消会议','避免忘记会议','邀请更多人','记录会议内容'],1],
+    ['B2','词汇','“Reliable” most nearly means:',['able to be trusted','expensive to produce','easy to replace','hard to find'],0],
+    ['B2','词汇','“Scarce” most nearly means:',['widely available','in short supply','recently invented','carefully tested'],1],
+    ['B2','语法','The report, ___ was published yesterday, recommends further research.',['that','what','which','where'],2],
+    ['B2','语法','If the team had left earlier, it ___ the train.',['would catch','would have caught','will catch','catches'],1],
+    ['B2','阅读理解','A city built protected cycle lanes. Cycling increased, but car use changed very little. Many new cyclists had previously used buses. What does the passage suggest?',['Most drivers switched to bicycles.','Cycling rose, though the effect on car use was limited.','Bus services were abolished.','Traffic disappeared.'],1],
+    ['B2','阅读理解','A trial found that students who slept longer recalled more words the next day. The researchers noted that the study was small and recommended a larger trial. What did the researchers recommend?',['A larger study.','Less sleep before tests.','The immediate adoption of a new law.','Ending vocabulary tests.'],0],
+    ['B2','语境推断','The manager’s proposal was tentative, pending more data. “Tentative” most nearly means:',['final and binding','provisional','widely rejected','secret'],1],
+    ['B2','语境推断','The survey excluded people without internet access, so its results may not represent the entire population. What is the concern?',['The sample may be biased.','Every answer was false.','The internet was too slow.','The sample included everyone.'],0],
+    ['C1','词汇','“Mitigate” most nearly means:',['make less severe','make permanent','explain in full','measure precisely'],0],
+    ['C1','词汇','“Plausible” most nearly means:',['certain to be true','apparently reasonable','impossible to test','completely irrelevant'],1],
+    ['C1','语法','Had the evidence been available earlier, the committee ___ differently.',['would decide','would have decided','decides','has decided'],1],
+    ['C1','语法','Only after the data were checked ___ the error.',['the team discovered','did the team discover','the team did discover','discovered the team did'],1],
+    ['C1','阅读理解','A policy reduced emissions in one city, but the researchers caution that its effect may depend on local transport alternatives. Which conclusion is supported?',['The policy will work equally everywhere.','Local conditions may affect the policy’s results.','Transport alternatives have no role.','Emissions increased in the city.'],1],
+    ['C1','阅读理解','The author accepts that digital tools can widen access to education, while arguing that access alone does not guarantee effective learning. What is the author’s position?',['Technology has no educational value.','Access helps, but is insufficient by itself.','Online learning is always effective.','Schools should ban digital tools.'],1],
+    ['C1','语境推断','The claim rests on a small sample; its apparent certainty is therefore unwarranted. “Unwarranted” most nearly means:',['not justified','widely accepted','carefully calculated','impossible to describe'],0],
+    ['C1','语境推断','Respondents who had stopped using the service were omitted. The reported satisfaction rate may consequently overstate satisfaction. Why?',['Former users may have different views.','All responses came from former users.','The service had no current users.','Satisfaction was measured twice.'],0]
+  ];
+  const bank = rows.map((r,i)=>Object.freeze({id:'p'+String(i+1).padStart(2,'0'),level:r[0],dimension:r[1],prompt:r[2],options:r[3],answer:r[4],source:'原创（原开发版标记，待核实）',difficulty:r[0],version:'baseline-1',rationale:null,distractors:r[3].filter((_,j)=>j!==r[4]),review:{status:'pending',reviewer:null}}));
+  function create(mode) {
+    if (mode !== 'quick' && mode !== 'deep') throw new Error('Unknown assessment mode');
+    return bank.filter(q=>mode==='deep'||(['词汇','阅读理解','语境推断'].includes(q.dimension)&&Number(q.id.slice(1))%2===1))
+      .map(({answer,distractors,review,rationale,...question})=>({...question,options:[...question.options]}));
+  }
+  function items(mode,answers={}) {
+    const base=create(mode);
+    if(mode!=='quick'||base.some(q=>!Object.hasOwn(answers,q.id)))return base;
+    const r=score(base,answers), candidates=[r.range[0],r.range[1]];
+    const used=new Set(base.map(q=>q.id));
+    const extras=create('deep').filter(q=>!used.has(q.id)&&candidates.includes(q.level)).slice(0,2);
+    return base.concat(extras);
+  }
+  function score(items, answers) {
+    const map=new Map(bank.map(q=>[q.id,q]));
+    const byLevel=Object.fromEntries(levels.map(level=>[level,{correct:0,total:0}]));
+    const byDimension=Object.fromEntries(dimensions.map(name=>[name,{correct:0,total:0}]));
+    let attempted=0,correct=0;
+    for(const item of items){
+      const q=map.get(item.id);
+      if(!q)throw new Error('Unknown assessment item');
+      const value=answers[q.id];
+      if(!Number.isInteger(value)||value < -1 || value >= q.options.length)throw new Error('Answer each question before scoring');
+      attempted++;const hit=value===q.answer;correct+=Number(hit);
+      byLevel[q.level].total++;byLevel[q.level].correct+=Number(hit);
+      byDimension[q.dimension].total++;byDimension[q.dimension].correct+=Number(hit);
+    }
+    if(!attempted)throw new Error('Assessment is empty');
+    // A conservative continuous ladder, never assume a higher level from a single correct item.
+    let achieved=0;
+    for(let i=0;i<levels.length;i++){
+      const x=byLevel[levels[i]];
+      if(!x.total || x.correct/x.total<0.6)break;
+      achieved=i;
+    }
+    const lower=achieved===levels.length-1?achieved-1:achieved;
+    const resultLevel=levels[lower];
+    const feedback=dimensions.filter(d=>byDimension[d].total&&byDimension[d].correct/byDimension[d].total<0.6);
+    const range=[resultLevel,levels[Math.min(lower+1,levels.length-1)]];
+    return {level:resultLevel,range,uncertainty:'高（试验规则，未经校准）',correct,total:attempted,byLevel,byDimension,practice:feedback,
+      notice:'试验性内部阅读起点；最低端 A1 仅为材料选择下限，不证明已达到 A1。题目及答案尚待审核，评分和补题规则未经试测校准，不是 CEFR 认证，也不能换算词汇量或考试成绩。'};
+  }
+  function audit(){return bank.map(q=>({...q,options:[...q.options],distractors:[...q.distractors],review:{...q.review}}));}
+  global.EnglishAssessment=Object.freeze({create,items,score,audit,levels,dimensions});
+})(window);
+</script>
+  <script>
+/* BEGIN EMBEDDED LEARNING ENGINE */
+(function(){
+'use strict';
+// Experimental, uncalibrated rules. No inference here constitutes a CEFR result.
+const levels=['A1','A2','B1','B2','C1','C2'];
+const index=l=>{const n=levels.indexOf(l);if(n<0)throw Error('Invalid level');return n};
+function profile(result,interests=[],marked=[]){
+  if(!result || !result.byDimension || !result.byLevel)throw Error('Assessment evidence required');
+  const byLevel=result.byLevel;
+  let lower=0;
+  for(let i=0;i<5;i++){const x=byLevel[levels[i]];if(!x||!x.total||x.correct/x.total<0.6)break;lower=i;}
+  // A1 is a floor for selecting content, not a claim that A1 was achieved.
+  if(lower===4)lower=3;
+  return {version:1,range:[levels[lower],levels[Math.min(lower+1,5)]],uncertainty:'高：题目及规则未经校准',
+    vocabulary:result.byDimension['词汇']||null,grammar:result.byDimension['语法']||null,
+    interests:interests.slice(0,10),markedWords:marked.slice(0,50),target:levels[lower]};
+}
+function supplement(bank,answers,result,limit=2){
+  if(!Number.isInteger(limit)||limit<0||limit>2)throw Error('Invalid supplemental limit');
+  const p=profile(result), candidates=[...p.range].filter(l=>l!=='C2');
+  return bank.filter(q=>candidates.includes(q.level)&&!Object.hasOwn(answers,q.id)).slice(0,limit).map(q=>q.id);
+}
+function request(p,topic){
+  if(!p || !Array.isArray(p.range)||p.range.length!==2||!topic?.trim())throw Error('Profile and topic required');
+  index(p.target);
+  return {protocol:'english-genius/1',kind:'article-request',profile:p,topic:topic.trim(),
+    constraints:{targetLevel:p.target,wordCount:'适合目标等级的短文',useMarkedWords:'适量使用，不强求',grammar:'依据画像中语法表现保守控制',
+      output:'JSON: protocol, kind=article, targetLevel, topic, title, text, grammarNotes, questions'}};
+}
+function check(req,article,lexicon){
+  if(req?.protocol!=='english-genius/1'||req.kind!=='article-request'||article?.protocol!==req.protocol||article.kind!=='article')throw Error('Invalid protocol');
+  const failures=[];const warnings=[];
+  if(article.targetLevel!==req.profile.target)failures.push('目标等级不一致');
+  if(typeof article.text!=='string'||!article.text.trim()||article.text.length>12000)failures.push('正文无效');
+  if(typeof article.title!=='string'||!article.title.trim())failures.push('标题缺失');
+  if(article.topic!==req.topic)failures.push('话题字段不一致');
+  if(!Array.isArray(article.questions)||!article.questions.length||article.questions.some(q=>!q||typeof q.prompt!=='string'||!q.prompt.trim()||!Array.isArray(q.options)||q.options.length<2||q.options.some(o=>typeof o!=='string'||!o.trim())||!Number.isInteger(q.answer)||q.answer<0||q.answer>=q.options.length||typeof q.rationale!=='string'||!q.rationale.trim()))failures.push('理解题格式无效：需题干、选项、答案下标和理由');
+  if(!Array.isArray(article.grammarNotes)||!article.grammarNotes.length)warnings.push('缺少语法结构说明，需人工核查');
+  const text=typeof article.text==='string'?article.text:'';
+  const words=text.toLowerCase().match(/[a-z]+(?:['’-][a-z]+)*/g)||[];
+  const sentences=text.split(/[.!?]+/).filter(x=>/[a-z]/i.test(x));
+  const ceiling={A1:12,A2:16,B1:20,B2:25,C1:30,C2:35}[req.profile.target];
+  if(!words.length||!sentences.length)failures.push('未检测到英文句子');
+  if(sentences.length&&words.length/sentences.length>ceiling)warnings.push('平均句长超过试验阈值');
+  let unknown=0,above=0,known=0;
+  for(const word of words){const l=lexicon?.[word];if(!l){unknown++;continue}known++;if(index(l)>index(req.profile.target))above++;}
+  const vocabularyWeak=req.profile.vocabulary?.total && req.profile.vocabulary.correct/req.profile.vocabulary.total<0.6;
+  const vocabThreshold=vocabularyWeak?0.08:0.15;
+  if(known&&above/known>vocabThreshold)warnings.push('分级词表中高于目标等级的词比例超过试验阈值'+(vocabularyWeak?'（已按词汇弱项收紧）':''));
+  if(!known||unknown/Math.max(1,words.length)>0.3)warnings.push('词表覆盖不足，词汇难度无法可靠判断');
+  const grammarMarkers=(text.match(/\b(?:although|whereas|unless|whose|which|whom|had\s+\w+\s+\w+)\b/gi)||[]).length;
+  if(req.profile.grammar?.total && req.profile.grammar.correct/req.profile.grammar.total<0.6){
+    if(grammarMarkers||sentences.some(s=>(s.match(/[a-z]+/gi)||[]).length>12))warnings.push('语法表现较弱，检测到潜在复杂结构或较长句，须人工核查');
+    else warnings.push('语法表现较弱；简单关键词检查无法排除复杂句，须人工核查');
+  } else warnings.push('语法复杂度未经可靠自动分析，须人工核查');
+  warnings.push('话题相关性、语法与读者适配性不能由此自动确认');
+  return {status:failures.length?'reject':'review',failures,warnings,metrics:{words:words.length,sentences:sentences.length,known,unknown,above,grammarMarkers,vocabThreshold},
+    notice:'试验性规则未校准；review 不等于通过或适合读者。'};
+}
+function adjust(current,history){
+  let n=index(current);if(!Array.isArray(history)||history.length<3)return current;
+  const last=history.slice(-3);
+  if(last.some(x=>!x||!['easy','ok','hard'].includes(x.difficulty)||typeof x.comprehension!=='number'||x.comprehension<0||x.comprehension>1||!Number.isFinite(x.markedRate)||x.markedRate<0||x.markedRate>1))return current;
+  if(last.every(x=>x.difficulty==='easy'&&x.comprehension>=0.8&&x.markedRate<=0.05))n=Math.min(n+1,5);
+  else if(last.every(x=>x.difficulty==='hard'&&x.comprehension<0.6&&x.markedRate>=0.1))n=Math.max(n-1,0);
+  return levels[n];
+}
+const api={levels,profile,supplement,request,check,adjust};
+if(typeof module!=='undefined'&&module.exports)module.exports=api;
+if(typeof window!=='undefined')window.EnglishLearningEngine=api;
+})();
+/* END EMBEDDED LEARNING ENGINE */
+  (()=>{
+    const root=document.getElementById('lexicon-integration-preview');
+    const $=id=>root.querySelector('#'+id);
+    const books=[
+      {id:'cet4',label:'四级词书',cover:'CET-4',tag:'DAILY LIFE',words:[['protect','保护','/prəˈtekt/'],['reduce','减少','/rɪˈduːs/'],['reuse','重复使用','/ˌriːˈjuːz/'],['habit','习惯','/ˈhæbɪt/'],['community','社区','/kəˈmjuːnəti/'],['environment','环境','/ɪnˈvaɪrənmənt/']],articles:[
+        {title:'One Cup, a Small Change',deck:'在咖啡店里培养一个小习惯。',sentences:[['Our community has a small coffee shop near the station.','我们社区的车站附近有一家小咖啡店。','Our community 是主语，has 是谓语，a small coffee shop 是宾语；near the station 表示地点。'],['The owner asks people to reuse their cups and reduce waste.','店主请大家重复使用杯子，并减少浪费。','ask somebody to do something 表示请某人做某事；reuse 和 reduce 是由 and 连接的并列动作。'],['This habit can help protect the environment.','这个习惯有助于保护环境。','This habit 是主语；can 后接动词原形 help，help 后可直接接 protect。'],['If I bring my own cup, I get a small discount.','如果我自带杯子，就能享受一点折扣。','If 引导真实条件状语从句；两部分用一般现在时说明通常成立的规则。']]},
+        {title:'A Saturday by the River',deck:'把一个好习惯带到户外。',sentences:[['Our community meets by the river on Saturday.','周六，我们社区的居民在河边集合。','Our community 是集合名词作主语；meets 是一般现在时谓语。'],['We collect old bags because we want to protect the river.','我们收集旧袋子，因为我们想保护河流。','because 引导原因状语从句；want 后接 to protect。'],['We reuse the clean bags to reduce waste.','我们重复使用干净的袋子，以减少浪费。','reuse 是谓语，the clean bags 是宾语；to reduce waste 表示目的。'],['This new habit is good for the environment.','这个新习惯有益于环境。','主句为主系表结构；be good for 表示对……有益。']]}]},
+      {id:'cet6',label:'六级词书',cover:'CET-6',tag:'WORK & STUDY',words:[['reliable','可靠的','/rɪˈlaɪəbəl/'],['benefit','益处','/ˈbenɪfɪt/'],['adapt','适应','/əˈdæpt/'],['resource','资源','/ˈriːsɔːrs/'],['efficient','高效的','/ɪˈfɪʃənt/'],['approach','方法','/əˈproʊtʃ/']],articles:[
+        {title:'A Better Way to Study',deck:'尝试一种更适合自己的学习方法。',sentences:[['Mina wants a reliable way to plan her study time.','Mina 想要一种可靠的方法来规划学习时间。','Mina 是主语；wants 后接宾语 a reliable way，不定式 to plan 修饰 way。'],['She tries a new approach that uses short daily tasks.','她尝试一种使用每日小任务的新方法。','that 引导定语从句，修饰 approach，that 在从句中作主语。'],['Each task uses one resource, so her study is more efficient.','每项任务使用一种资源，因此她的学习更高效。','so 连接原因和结果；more efficient 是形容词比较级作表语。'],['The main benefit is that she can adapt her plan each week.','主要的好处是，她每周都能调整计划。','that 引导表语从句；can 后接动词原形 adapt。']]},
+        {title:'Sharing a Simple Plan',deck:'把一个方法分享给朋友。',sentences:[['Mina shares her approach with a friend.','Mina 把自己的方法分享给一位朋友。','share something with somebody 表示与某人分享某事物。'],['They choose a reliable resource for their reading practice.','他们为阅读练习选择了一种可靠的资源。','They 是主语，choose 是谓语，a reliable resource 是宾语。'],['The benefit of working together is clear.','一起学习的益处很明显。','The benefit 是主语中心词；of working together 修饰 benefit，is clear 是系表结构。'],['They adapt the plan when a task is not efficient.','如果某项任务效率不高，他们就会调整计划。','when 引导时间或条件背景从句；主句 adapt the plan 是动宾结构。']]}]},
+      {id:'ielts',label:'雅思词书',cover:'IELTS',tag:'CITY & ENVIRONMENT',words:[['sustainable','可持续的','/səˈsteɪnəbəl/'],['consumption','消耗','/kənˈsʌmpʃən/'],['transport','交通运输','/ˈtrænspɔːrt/'],['emission','排放','/ɪˈmɪʃən/'],['infrastructure','基础设施','/ˈɪnfrəstrʌktʃər/'],['resident','居民','/ˈrezɪdənt/']],articles:[
+        {title:'A Small Change in City Travel',deck:'从城市交通认识一组主题词。',sentences:[['A resident asks for better transport near her home.','一位居民希望她家附近的交通能有所改善。','A resident 是主语，asks for 表示请求得到；better transport 是介词宾语。'],['She believes sustainable travel can lower fuel consumption.','她认为可持续的出行方式可以减少燃料消耗。','believes 后接省略 that 的宾语从句；travel 是从句主语，can lower 是谓语。'],['A cleaner bus produces less carbon emission than an older one.','一辆更清洁的公交车比旧公交车产生的碳排放更少。','less...than... 用于比较数量；one 代指前文提到的 bus。'],['Better infrastructure can make daily travel easier.','更好的基础设施能让日常出行更加便利。','make + 宾语 daily travel + 形容词补语 easier，表示使……更便利。']]},
+        {title:'Walking to the Local Market',deck:'居民如何改变日常出行。',sentences:[['One resident walks to the market instead of driving.','一位居民步行去市场，而不是开车。','instead of 是介词短语，后接动名词 driving。'],['Her fuel consumption is lower when she walks.','她步行时，燃料消耗会更低。','when 引导时间状语从句；lower 是形容词比较级作表语。'],['She supports better infrastructure for sustainable transport.','她支持为可持续交通建设更好的基础设施。','supports 是谓语，better infrastructure 是宾语；for sustainable transport 说明用途。'],['Less traffic can reduce carbon emission in the town.','更少的交通流量可以减少镇上的碳排放。','Less traffic 是主语；can reduce 是谓语，carbon emission 是宾语。']]}]}
+    ];
+    const pack=(id,label,cover,list,articles=[])=>({id,label,cover,words:list.split(' ').map(t=>t.split('/')),articles});
+    const story=(title,deck,...rows)=>({title,deck,sentences:rows.map(r=>r.split('|'))});
+    books.unshift(
+      pack('kids','幼儿启蒙','ABC','cat/小猫 dog/小狗 sun/太阳 apple/苹果 red/红色 blue/蓝色 ball/球 duck/鸭子'),
+      pack('primary','小学英语','Primary','school/学校 friend/朋友 garden/花园 water/水 bag/书包 lunch/午餐 read/阅读 happy/快乐的'),
+      pack('junior','初中 · 中考','Junior','borrow/借入 return/归还 library/图书馆 practice/练习 invite/邀请 quiet/安静的 share/分享 choose/选择'),
+      pack('senior','高中 · 高考','Senior','improve/改善 opportunity/机会 challenge/挑战 achieve/实现 prevent/阻止 provide/提供 volunteer/志愿者 evidence/证据'));
+    books.push(pack('grad','考研英语','Graduate','assume/假定 assess/评估 interpret/解读 imply/暗示 crucial/关键的 indicate/表明'),
+      pack('toefl','托福词汇','TOEFL','habitat/栖息地 species/物种 migrate/迁徙 climate/气候 decline/下降 diversity/多样性'),
+      pack('academic','学术英语','Academic','inference/推论 plausible/看似合理的 tentative/暂定的 ambiguous/有歧义的 bias/偏差 hypothesis/假设'));
+    const publishedBooks=[];
+    if(window.ENGLISH_VOCABULARY?.levels){
+      for(const level of ['A1','A2','B1','B2','C1','C2']){
+        const source=level==='C1'||level==='C2'?'Octanove':'CEFR-J';
+        const words=(window.ENGLISH_VOCABULARY.levels[level]||[]).map(entry=>[entry.word,entry.pos.join(', '),'']);
+        const item={id:'level-'+level,label:level+' 分级词汇',cover:level,words,source};
+        books.push(item);publishedBooks.push(item);
+      }
+    }
+    let bookPage=0,bookSearch='';
+    const pageSize=24;
+    function filteredBookWords(book){
+      const q=bookSearch.trim().toLocaleLowerCase();
+      return q?book.words.filter(row=>row[0].toLocaleLowerCase().includes(q)):book.words;
+    }
+    const paths=[
+      ['A1','图文短句','kids',[
+       story('The Red Ball','🐈　🔴　🐕','I see a cat.|我看见一只猫。|I 作主语，see 是动词，a cat 是宾语。','The cat has a red ball.|小猫有一个红球。|主语是单数，have 变为 has。red 修饰 ball。','A dog runs to the ball.|一只小狗跑向球。|to 表示方向，runs 是第三人称单数形式。'),
+       story('A Little Duck','☀️　🦆　🍎','The sun is up.|太阳升起来了。|is 后的 up 描述状态。','A duck sees an apple.|一只鸭子看见一个苹果。|apple 以元音音素开头，用 an。','The apple is red.|苹果是红色的。|red 是表语，说明苹果的颜色。')]],
+      ['A2','生活微故事','primary',[
+       story('Lunch in the Garden','午休时的新朋友','I take my lunch to the school garden.|我带着午餐去学校花园。|take ... to ... 表示把某物带到某地。','A friend sits next to me.|一位朋友坐在我旁边。|next to me 表示位置。','We share an apple and drink some water.|我们分吃一个苹果，喝了点水。|share 和 drink 共用主语 We。'),
+       story('The Blue Bag','放学后的发现','I find a blue bag after school.|放学后我找到一个蓝书包。|after school 作时间状语。','My friend is looking for it.|我的朋友正找它。|is looking 是现在进行时，look for 表示寻找。','She is happy to see it again.|再次见到书包，她很开心。|to see it again 表示开心的原因。')]],
+      ['B1','日常叙事与基础从句','cet4',books.find(b=>b.id==='cet4').articles],
+      ['B2','科普与论说','toefl',[
+       story('A Bridge for Wildlife','公路如何改变动物的活动范围',
+       'When a busy road divides a forest, animals may lose access to important parts of their natural habitat.|繁忙的道路把森林一分为二时，动物可能无法到达自然栖息地的重要区域。|When 引导时间从句。lose access to 表示无法再进入或使用。','A bridge covered with native plants can help several species cross the road without coming into contact with traffic.|铺满本地植物的桥能帮助多个物种避开车流穿过公路。|covered with native plants 是过去分词短语，修饰 bridge。without 后接动名词。'),
+       story('A New Route North','追踪鸟类的迁徙路线','As the climate changes, some birds migrate earlier in spring and reach their breeding grounds before food becomes plentiful.|随着气候变化，一些鸟类春迁提前，在食物充足之前就抵达繁殖地。|As 引导背景从句，migrate 和 reach 并列，before 引出时间。','Researchers compare local records with satellite data to discover whether these changes explain a recent decline in bird numbers.|研究人员将当地记录与卫星数据对照，探究这些变化能否解释近期鸟类数量的下降。|to discover 表示目的，whether 引导宾语从句。')]],
+      ['C1+','学术阅读与复杂句','academic',[
+       story('The Missing Voices','调查中的选择偏差','Had the researchers surveyed only those who returned, the inference that the course benefited everyone would have seemed entirely plausible.|如果研究者只调查回来的人，课程让所有人受益这一推论就会显得十分合理。|Had 提前相当于 If the researchers had surveyed。that 从句解释 inference 的内容。','Selection bias, a systematic distortion of the evidence available to observers, is particularly difficult to detect when those who leave remain silent.|选择偏差是观察者所能获取的证据发生的系统性扭曲，当离开的人保持沉默时尤其难以察觉。|两个逗号间是同位语，主句主干为 Selection bias is particularly difficult to detect。'),
+       story('What Counts as Evidence?','区分假设与结论','Were the evidence less ambiguous, the committee might be willing to endorse a hypothesis that currently rests on a single observation.|如果证据更明确，委员会或许愿意支持一个目前只基于单次观察的假设。|Were 前置表示虚拟条件，that 从句修饰 hypothesis。','Only when independent teams reproduce the result will a tentative explanation become a credible basis for further investigation.|只有在独立团队复现结果后，暂时的解释才会成为进一步研究的可靠基础。|Only 加时间状语置于句首，主句部分倒装，will 放在主语前。')]]
+    ];
+    const tests=[
+      [['kids',0,'🐶','🐱','🐰',1],['kids',2,'☀️','🌙','⭐',0]],
+      [['primary',2,'厨房','花园','书店',1],['junior',0,'赠送','出售','借入',2]],
+      [['senior',0,'改善','取消','保持',0],['cet4',1,'收集','制造','减少',2]],
+      [['cet6',0,'罕见的','可靠的','昂贵的',1],['ielts',1,'消耗','供应','储存',0]],
+      [['grad',3,'证实','暗示','反驳',1],['academic',2,'一致的','确定的','暂定的',2]]
+    ];
+    function action(host,label,fn,primary=false){
+      const el=element('button',label,'cursor-interaction'+(primary?' lx-primary':''));
+      el.type='button';el.addEventListener('click',fn);host.append(el);return el;
+    }
+    const skills=['语法基础','句子理解','阅读理解','语境推断'];
+    const extra=[
+      ['Tom has a cat. It is cold. Tom gives the cat a warm bed.',
+       ['Tom ___ a cat.','have','has','having',1],['谁给猫准备了床？','Tom','猫','没有提到',0],['Tom 养了什么？','鱼','狗','猫',2],['warm 在这里是什么意思？','潮湿的','暖和的','冰冷的',1]],
+      ['Mia usually walks to school. Today it is raining hard, so her father drives her there.',
+       ['Mia usually ___ to school.','walks','walk','walking',0],['there 指哪里？','家','车站','学校',2],['今天谁送 Mia？','老师','爸爸','妈妈',1],['raining hard 是说什么？','雨很大','雨停了','下雪了',0]],
+      ['Although the library was closing, Ben stayed to help a child find a book. He missed his bus but said it was worth it.',
+       ['Although 表示什么关系？','目的','让步','原因',1],['谁想找书？','Ben','司机','孩子',2],['Ben 为什么留下来？','帮助孩子','还书','等车',0],['worth it 暗示什么？','他抱怨车晚点','他不后悔留下','他没找到书',1]],
+      ['The city added cycle lanes to reduce traffic. Although more people now cycle, most of them previously took the bus. Car use has barely changed.',
+       ['to reduce traffic 表示什么？','目的','结果','对比',0],['them 指谁？','司机','公交乘客全体','现在骑车的人',2],['哪项符合原文？','开车明显减少','骑车的人增加','公交已停运',1],['barely changed 暗示什么？','增长很快','大幅下降','几乎没变化',2]],
+      ['Had the survey included residents who moved away, the apparent rise in satisfaction might have vanished. The authors therefore qualify their conclusion.',
+       ['Had 前置相当于什么？','If the survey had included','Because the survey included','When the survey included',0],['哪件事是假设？','撰写结论','调查迁走的居民','开展调查',1],['作者为何谨慎？','居民拒绝回答','没有任何数据','样本可能有偏差',2],['qualify 在此处指什么？','证明正确','限定适用范围','取得资格',1]]
+    ];
+    function answerTest(i){
+      const quiz=state.quiz,items=EnglishAssessment.items(quiz.mode,quiz.answers);
+      const remaining=items.filter(q=>!(q.id in quiz.answers)),q=remaining[0];
+      if(!q)return;
+      quiz.answers[q.id]=i;
+      if(EnglishAssessment.items(quiz.mode,quiz.answers).every(q=>Object.hasOwn(quiz.answers,q.id))){
+        const result=EnglishAssessment.score(EnglishAssessment.items(quiz.mode,quiz.answers),quiz.answers);
+        logEvent('assessment_completed');
+        const level=result.level==='C1'?'C1+':result.level;
+        if(state.level&&state.level!==level){state.marked=[];state.sentence=0;if(!readingDone())state.stage='reading';}
+        state.level=level;state.readingBook=level;state.quiz=null;state.paused=null;
+        state.quickAnswers=quiz.mode==='quick'?quiz.answers:state.quickAnswers;
+        state.detail={...result,mode:quiz.mode};
+      }
+      changed();
+    }
+    const path=()=>paths.find(p=>p[0]===state.level)||paths[0];
+    function profile(){
+      const quiz=state.quiz,host=$('lx-test'),locked=!state.level||!!quiz;
+      root.querySelector('[data-main="learn"]').disabled=locked;
+      $('lx-home').hidden=!!quiz;host.hidden=!quiz;
+      if(quiz){
+        const items=EnglishAssessment.items(quiz.mode,quiz.answers);
+        const remaining=items.filter(q=>!(q.id in quiz.answers)),q=remaining[0];
+        if(!q){state.quiz=null;changed();return;}
+        host.replaceChildren();
+        host.append(element('span',(quiz.mode==='quick'?'快速评估':'深度评估')+' · '+(items.length-remaining.length+1)+' / '+items.length+' · '+q.dimension,'lx-pill'));
+        host.append(element('p',q.prompt,'lx-article'));
+        host.append(element('p','请选择最合适的答案','lx-muted'));
+        const opts=element('div',undefined,'lx-choice');host.append(opts);
+        q.options.forEach((text,i)=>action(opts,text,()=>answerTest(i)));
+        action(host,'不确定',()=>answerTest(-1));
+        action(host,'稍后继续',()=>{state.paused=quiz;state.quiz=null;changed()});
+        return;
+      }
+      const band=state.level==='C1+'?'C1':state.level;
+      $('lx-level').textContent=band||'Not assessed';
+      $('lx-level').dataset.empty=String(!band);
+      const scale=$('lx-scale');
+      scale.replaceChildren();
+      scale.append(element('div','欧洲语言共同参考框架 · 阅读能力举例','lx-muted'));
+      for(const [code,name,desc] of [
+        ['A1','入门','能认出常见词，读懂简单标牌和配图短句。'],
+        ['A2','基础','能读懂简短留言，从菜单、通知中找到具体信息。'],
+        ['B1','中级','能读懂熟悉话题的文章，理清故事经过和主要观点。'],
+        ['B2','中高级','能把握较复杂文章的主旨，分清作者的观点和论据。'],
+        ['C1','高级','能理解较长、较复杂的文章，读出作者没有明说的态度或意图。'],
+        ['C2','精通','能理解高度抽象或结构复杂的文本，辨别细微的语气和含义差别。']
+      ]){
+        const row=element('div');
+        row.setAttribute('aria-current',String(code===band));
+        row.append(element('strong',code+' · '+name+(code===band?'　当前推荐':'')),element('p',desc));
+        scale.append(row);
+      }
+      scale.append(element('div','评估最高推荐 C1，结果为非标准化的阅读起点，不能代表 CEFR 认证或词汇量。','lx-muted'));
+      $('lx-feedback').hidden=!state.detail;
+      if(state.detail){
+        const r=state.detail;
+        $('lx-feedback').textContent=(r.mode==='quick'?'快速':'深度')+'评估 '+r.correct+' / '+r.total+'。'+
+          '区间 '+(r.range||[r.level,r.level]).join('–')+'；不确定性 '+(r.uncertainty||'未计算')+'。'+
+          (r.practice.length?'建议练习：'+r.practice.join('、')+'。':'本次题目表现较好。')+r.notice;
+      }
+      renderTracking();
+      $('lx-deep-label').textContent=state.paused?'继续深度评估':'深度评估';
+      $('lx-go-learning').hidden=locked;
+    }
+    const defaults=()=>({version:2,main:'mine',level:null,quiz:null,picks:{},skipped:{},finished:{},daily:{},rounds:{},month:0,view:'reading',source:'book',book:null,readingBook:'cet4',bookStarted:false,bookQueues:{},readingQueue:[],readingStarted:false,words:{},marked:[],goal:1,completed:0,articleIndex:0,stage:'reading',sentence:0,articles:[],grammar:[],srsReview:false,reviewHistory:[]});
+    let state=defaults();
+    function logEvent(code){state.diagnostics=[...(state.diagnostics||[]),{code,time:Date.now()}].slice(-100);}
+    function restore(snapshot){if(snapshot?.version===2){state={...defaults(),...snapshot};render();}}
+    const bookBy=id=>books.find(b=>b.id===id)||books[0];
+    function article(){const imported=state.currentImport;if(imported)return imported;const list=path()[3];return list[state.articleIndex%list.length];}
+    function renderComprehension(){const imp=state.currentImport,host=$('lx-comprehension-items');$('lx-comprehension').hidden=!imp;host.replaceChildren();if(!imp)return;imp.questions.forEach((q,i)=>{const group=element('div');group.append(element('p',(i+1)+'. '+q.prompt));q.options.forEach((option,j)=>{const b=action(group,option,()=>{imp.answers[i]=j;changed();});b.setAttribute('aria-pressed',String(imp.answers[i]===j));});host.append(group);});$('lx-reader-difficulty').value=imp.difficulty||'';}
+    function renderImportHistory(){const host=$('lx-import-history');host.replaceChildren();for(const item of state.importedArticles||[])action(host,'重读：'+item.title,()=>{state.currentImport=item;state.stage='reading';state.sentence=0;state.marked=[];changed();});$('lx-complete-article').disabled=!!state.currentImport?.completed;}
+    function readingDone(){return state.stage==='done'&&state.completed>=state.goal;}
+    function dueWords(now=Date.now()){return Object.keys(state.words).filter(w=>Number.isFinite(state.words[w]?.srs?.due)&&state.words[w].srs.due<=now);}
+    const design={independent:true};
+    const STORAGE='english-genius-release-v1';
+    function save(){
+      if(state.currentImport)state.importedArticles=(state.importedArticles||[]).map(x=>x.id===state.currentImport.id?state.currentImport:x);
+      try{localStorage.setItem(STORAGE,JSON.stringify(state));}
+      catch(e){$('lx-status').textContent='保存失败，学习进度可能丢失。请检查浏览器存储空间或隐私设置。';}
+    }
+    function changed(message=''){render();$('lx-status').textContent=message;save();}
+    function renderTracking(){
+      $('lx-track-levels').textContent='最近评估起点：'+(state.level||'未评估')+'；当前阅读目标：'+(state.readingTarget||state.level||'未评估');
+      const n=Number.isInteger(state.feedbackSinceAdjustment)?Math.max(0,Math.min(2,state.feedbackSinceAdjustment)):0;
+      $('lx-track-next').textContent='距离下次尝试调整还需 '+(3-n)+' 篇带完整反馈的导入文章；满足条件也可能不变。';
+      const host=$('lx-track-history');host.replaceChildren();
+      const history=Array.isArray(state.readingFeedback)?state.readingFeedback.slice(-3):[];
+      if(!history.length){host.append(element('p','暂无阅读反馈。','lx-muted'));return;}
+      const labels={easy:'容易',ok:'合适',hard:'困难'};
+      for(const entry of history){const rate=(v,d)=>Number.isFinite(v)?(v*100).toFixed(d)+'%':'未知';host.append(element('p',(entry.title||'未命名文章')+' · '+(labels[entry.difficulty]||'未知')+' · 理解 '+rate(entry.comprehension,0)+' · 生词标记 '+rate(entry.markedRate,1)));}
+    }
+    function setView(view){if(!state.level)return;state.main='learn';state.view=view;changed();}
+    function element(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
+    function renderBooks(){
+      const id=state.book,shelf=$('lx-books'),detail=$('lx-book-selected');
+      shelf.hidden=!!id;detail.hidden=!id;shelf.replaceChildren();
+      if(!id){
+        if(!publishedBooks.length)shelf.append(element('p','词库加载失败，请检查 data/vocabulary-data.js 是否存在。','lx-muted'));
+        for(const b of publishedBooks){
+          const tile=action(shelf,'',()=>{state.book=b.id;bookPage=0;bookSearch='';$('lx-word-search').value='';changed()});
+          tile.append(element('b',b.cover),element('strong',b.label),element('small',b.words.length.toLocaleString()+' 词 · '+b.source+'　→'));
+        }
+        return;
+      }
+      const b=bookBy(id),picks=state.picks[id]||[],skipped=state.skipped[id]||[],done=state.finished[id]||[];
+      $('lx-book-name').textContent=b.label;
+      $('lx-book-summary').textContent='已选 '+picks.length+' / '+b.words.length+' 词';
+      const entries=$('lx-entries');entries.replaceChildren();
+      const filtered=filteredBookWords(b),pages=Math.max(1,Math.ceil(filtered.length/pageSize));
+      bookPage=Math.max(0,Math.min(bookPage,pages-1));
+      $('lx-page-label').textContent=filtered.length?'第 '+(bookPage+1)+' / '+pages+' 页 · 共 '+filtered.length+' 词':'没有匹配的词';
+      $('lx-previous').disabled=bookPage===0;
+      $('lx-next').disabled=bookPage>=pages-1;
+      filtered.slice(bookPage*pageSize,(bookPage+1)*pageSize).forEach(([w,meaning,ipa])=>{
+        const row=element('label',undefined,'cursor-interaction'),cb=element('input'),copy=element('span');
+        cb.type='checkbox';cb.checked=picks.includes(w);
+        cb.addEventListener('change',()=>{
+          state.picks[id]=cb.checked?[...picks,w]:picks.filter(x=>x!==w);
+          if(cb.checked){state.skipped[id]=skipped.filter(x=>x!==w);state.finished[id]=done.filter(x=>x!==w)}
+          changed();
+        });
+        copy.append(element('strong',w),element('small',[meaning,ipa,skipped.includes(w)?'今日跳过':done.includes(w)?'已练习':''].filter(Boolean).join(' · ')));
+        row.append(cb,copy);entries.append(row);
+      });
+      $('lx-start-book').disabled=!picks.length||(!design.independent&&!readingDone());
+      $('lx-start-book').textContent='开始学习 '+picks.length+' 词 →';
+      $('lx-policy-note').textContent=!design.independent&&!readingDone()?'完成今日阅读后可开始。':'只学勾选的词，按词表顺序出卡。跳过的词可重新勾选。';
+    }
+    function currentQueue(){return state.source==='book'?(state.bookQueues[state.book]||[]):state.readingQueue;}
+    function renderVocabulary(){const reading=state.source==='reading',queue=currentQueue();const pending=queue.length+round().later.length;const started=reading?state.readingStarted:state.bookStarted;const canRead=readingDone()||state.srsReview;$('lx-due-count').textContent='到期 '+dueWords().length+' 词';$('lx-skip').hidden=reading;const flash=(reading||design.independent||canRead)&&started&&queue.length>0&&(!reading||canRead);root.querySelectorAll('[data-source]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.source===state.source)));$('lx-reading-badge').textContent=String(Object.values(state.words).filter(w=>w.reading).length);$('lx-selected-label').textContent=reading?'来自今日阅读':state.book?bookBy(state.book).label:'选择一本词书';$('lx-book-picker').hidden=reading||state.bookStarted;renderBooks();$('lx-flash-wrap').hidden=!flash;$('lx-vocab-empty').hidden=flash||(!reading&&!state.bookStarted);$('lx-back-books').textContent=reading?'← 返回今日阅读':'← 调整选词';if(flash){$('lx-active-word').textContent=queue[0];$('lx-card-source').textContent=reading?'阅读生词':bookBy(state.book).label;$('lx-card-count').textContent='待学 '+pending+' 个';}if(reading){const count=Object.values(state.words).filter(w=>w.reading).length;$('lx-empty-title').textContent=!canRead?'完成今日阅读后开始学习':count===0?'暂无待学词汇':queue.length===0&&started?'今日学习已完成':'已收集 '+count+' 个生词';$('lx-empty-copy').textContent=!canRead?'阅读中标注的生词会保留在这里。':count===0?'在文章里单击不认识的词即可加入。':queue.length===0&&started?'':'可以开始复习阅读中标记的词汇。';$('lx-empty-action').textContent=canRead&&count>0&&!started?'开始学习 →':'去今日阅读';}else if(state.bookStarted&&queue.length===0){$('lx-empty-title').textContent=(state.skipped[state.book]||[]).length?'本组练习结束':'今日学习已完成';$('lx-empty-copy').textContent='本组已结束，今日跳过 '+(state.skipped[state.book]||[]).length+' 词。';$('lx-empty-action').textContent='返回词表';}}
+    function renderArticle(){const a=article(),b=bookBy(path()[2]);$('lx-difficulty').textContent=path()[1]+' · 示例短文';$('lx-reading-title').textContent=a.title;$('lx-reading-deck').textContent=a.deck;$('lx-reading-book-label').textContent=path()[0].replace('+','')+' · '+b.label+'参考词';$('lx-progress').textContent='已完成 '+state.completed+' / '+state.goal+' 篇';if($('lx-goal').valueAsNumber!==state.goal)$('lx-goal').value=String(state.goal);const host=$('lx-article');host.replaceChildren();a.sentences.forEach((row,i)=>{const paragraph=element('p');paragraph.dataset.sentence=String(i);if(state.stage==='precision'){const sentence=element('button',row[0],'cursor-interaction');sentence.type='button';sentence.setAttribute('aria-pressed',String(state.sentence===i));sentence.addEventListener('click',()=>selectSentence(i));paragraph.append(sentence);}else{const parts=row[0].split(/([A-Za-z]+(?:['’][A-Za-z]+)*)/);parts.forEach(part=>{if(!/^[A-Za-z]/.test(part)){paragraph.append(document.createTextNode(part));return;}const key=part.toLowerCase(),button=element('button',part,'cursor-interaction');button.type='button';button.dataset.marked=String(state.marked.includes(key));button.dataset.target=String(books.some(b=>b.words.some(w=>w[0]===key)));button.setAttribute('aria-label',part+(state.marked.includes(key)?'，已加入生词，双击取消':'，单击加入生词'));button.disabled=state.stage==='done';button.addEventListener('click',event=>{clearTimeout(clickTimer);if(event.detail>1)return;clickTimer=setTimeout(()=>markWord(key,row[0]),300);});button.addEventListener('dblclick',event=>{clearTimeout(clickTimer);event.preventDefault();unmarkWord(key);});paragraph.append(button);});}host.append(paragraph);});$('lx-stage-hint').textContent=state.stage==='precision'?'单击句子查看翻译和结构分析。':state.stage==='done'?'已完成今日目标。增加每日篇数可继续阅读。':'单击生词加入学习，双击取消；虚线表示词书收录词。';$('lx-autonomous').hidden=state.stage!=='reading';$('lx-precision').hidden=state.stage!=='precision';$('lx-reading-done').hidden=state.stage!=='done';$('lx-marked-summary').textContent='已标记 '+state.marked.length+' 个生词';if(state.stage==='precision'){const row=a.sentences[state.sentence]||a.sentences[0];$('lx-sentence-original').textContent=row[0];$('lx-translation').textContent=row[1];$('lx-grammar').textContent=row[2];$('lx-sentence-position').textContent=(state.sentence+1)+' / '+a.sentences.length;$('lx-prev-sentence').disabled=state.sentence===0;$('lx-next-sentence').disabled=state.sentence===a.sentences.length-1;$('lx-complete-article').textContent=state.completed+1>=state.goal?'精读完成，今日完成':'精读完成，下一篇';}}
+    let lastPaper='',lastSentence='',lastScreen='';
+    function positionContent(){
+      const paper=state.level+'/'+state.articleIndex;
+      const sentence=paper+'/'+state.sentence+'/'+state.stage;
+      const screen=state.main==='mine'?(state.quiz?'quiz':'home'):state.view;
+      if(lastScreen!==screen||lastPaper!==paper)root.querySelector('.lx-main').scrollTop=0;
+      if(lastPaper!==paper)$('lx-paper-scroll').scrollTop=0;
+      if(lastSentence!==sentence){
+        $('lx-explain-scroll').scrollTop=0;
+      }
+      lastPaper=paper;lastSentence=sentence;lastScreen=screen;
+    }
+    const dayKey=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].join('-');
+    function duration(ms=0){
+      const minutes=Math.floor(ms/60000);
+      return Math.floor(minutes/60)+'h '+String(minutes%60).padStart(2,'0')+'m';
+    }
+    let selectedDate=null;
+    function updateTime(){
+      $('lx-stat-time').textContent=duration(state.activeMs);
+      const d=selectedDate||new Date();
+      $('lx-day').textContent=d.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+      $('lx-day-time').textContent=duration(state.daily[dayKey(d)]);
+    }
+    function drawMonth(){
+      const base=selectedDate||new Date(),year=base.getFullYear(),month=base.getMonth(),first=new Date(year,month,1);
+      $('lx-month').textContent=base.toLocaleDateString('en-US',{year:'numeric',month:'long'});
+      const cal=$('lx-calendar');cal.replaceChildren();
+      for(const d of ['Mo','Tu','We','Th','Fr','Sa','Su'])cal.append(element('span',d,'lx-muted'));
+      for(let i=0;i<42;i++){
+        const d=new Date(year,month,i+1-(first.getDay()+6)%7);
+        if(d.getMonth()!==month){cal.append(element('span'));continue}
+        const btn=action(cal,String(d.getDate()),()=>{selectedDate=d;drawMonth();updateTime()});
+        btn.setAttribute('aria-pressed',String(d.getDate()===base.getDate()));
+        btn.dataset.used=String(!!state.daily[dayKey(d)]);
+      }
+    }
+    function moveMonth(delta){
+      const base=selectedDate||new Date();selectedDate=new Date(base.getFullYear(),base.getMonth()+delta,1);drawMonth();updateTime();
+    }
+    $('lx-prev-month').addEventListener('click',()=>moveMonth(-1));
+    $('lx-next-month').addEventListener('click',()=>moveMonth(1));
+    $('lx-time-details').addEventListener('toggle',()=>{drawMonth();updateTime()});
+    function overview(){
+      $('lx-stat-reading').textContent=state.articles.length.toLocaleString('en-US');
+      const studied=new Set(state.studied||[]);
+      for(const [word,record] of Object.entries(state.words))if(record.rating)studied.add(word.toLowerCase());
+      $('lx-stat-words').textContent=studied.size.toLocaleString('en-US');
+      updateTime();if($('lx-time-details').open)drawMonth();
+    }
+    function render(){ $('lx-mine').hidden=state.main!=='mine';$('lx-learn').hidden=state.main!=='learn';root.querySelectorAll('[data-main]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.main===state.main)));root.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===state.view)));$('lx-reading').hidden=state.view!=='reading';$('lx-vocabulary').hidden=state.view!=='vocabulary';overview();profile();if(state.level){renderVocabulary();renderArticle();renderComprehension();renderImportHistory();if(state.currentImport)$('lx-difficulty').textContent='模型文章 · 自动检查仅供参考';}positionContent();}
+    let clickTimer=null;
+    function markWord(key,sentence){if(state.stage!=='reading')return;state.marked=[...new Set([...state.marked,key])];const previous=state.words[key]||{};state.words[key]={...previous,reading:true,originalSentence:previous.originalSentence||sentence};if(!previous.reading){state.readingQueue=[...new Set([...state.readingQueue,key])];state.readingStarted=false;}changed('已加入生词：'+key);}
+    function unmarkWord(key){if(state.stage!=='reading')return;state.marked=state.marked.filter(w=>w!==key);if(state.words[key]?.reading){if(state.words[key].book)delete state.words[key].reading;else delete state.words[key];}state.readingQueue=state.readingQueue.filter(w=>w!==key);const r=round('reading');r.later=r.later.filter(w=>w!==key);delete r.count[key];refill(state.readingQueue,r);changed('已取消生词：'+key);}
+    function startBook(){
+      const id=state.book,p=state.picks[id]||[];
+      if(!id||!p.length||!design.independent&&!readingDone())return;
+      const r=round(),selected=bookBy(id).words.map(w=>w[0]).filter(w=>p.includes(w));
+      r.later=r.later.filter(w=>selected.includes(w));
+      const keep=currentQueue().filter(w=>selected.includes(w));
+      state.bookQueues[id]=keep.concat(selected.filter(w=>!keep.includes(w)&&!r.later.includes(w)));
+      refill(currentQueue(),r);
+      state.bookStarted=true;changed();
+    }
+    function removePick(word,field){
+      const id=state.book;
+      state.picks[id]=state.picks[id].filter(w=>w!==word);
+      (state[field][id]??=[]).push(word);
+    }
+    $('lx-skip').addEventListener('click',()=>{
+      if(state.source!=='book'||!currentQueue().length)return;
+      const w=currentQueue().shift();delete round().count[w];removePick(w,'skipped');refill(currentQueue(),round());changed();
+    });
+    $('lx-test-start').addEventListener('click',()=>{$('lx-guide').open=false;state.quiz={mode:'quick',answers:{}};state.paused=null;changed()});
+    function exportRecord(){if(!state.detail){$('lx-export-data').value='请先完成评估。';return null;}const text=JSON.stringify({detail:state.detail,words:state.words,learningProfile:state.learningProfile||{},readingTarget:state.readingTarget||state.level,readingFeedback:state.readingFeedback||[]},null,2);$('lx-export-data').value=text;return text;}
+    $('lx-export').addEventListener('click',()=>{exportRecord();});
+    $('lx-download-record').addEventListener('click',()=>{const text=exportRecord();if(text===null)return;let url;try{url=URL.createObjectURL(new Blob([text],{type:'application/json;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='记录.json';root.append(link);try{link.click();}finally{link.remove();}setTimeout(()=>URL.revokeObjectURL(url),1000);$('lx-status').textContent='已发起下载，请检查浏览器下载记录。';}catch(e){if(url)URL.revokeObjectURL(url);$('lx-status').textContent='下载失败，请复制文本框中的交接数据。';}});
+    $('lx-diagnostics-button').addEventListener('click',()=>{$('lx-diagnostics').value=JSON.stringify(state.diagnostics||[],null,2);});
+    $('lx-deep').addEventListener('click',()=>{
+      $('lx-guide').open=false;
+      state.quiz=state.paused?.mode==='deep'?state.paused:{mode:'deep',answers:{...(state.quickAnswers||{})}};
+      state.paused=null;changed();
+    });
+    $('lx-shelf').addEventListener('click',()=>{state.book=null;changed()});
+    $('lx-word-search').addEventListener('input',()=>{bookSearch=$('lx-word-search').value;bookPage=0;renderBooks()});
+    $('lx-previous').addEventListener('click',()=>{bookPage--;renderBooks()});
+    $('lx-next').addEventListener('click',()=>{bookPage++;renderBooks()});
+    $('lx-all').addEventListener('click',()=>{const id=state.book,words=filteredBookWords(bookBy(id)).slice(bookPage*pageSize,(bookPage+1)*pageSize).map(w=>w[0]);state.picks[id]=[...new Set([...(state.picks[id]||[]),...words])];state.skipped[id]=(state.skipped[id]||[]).filter(w=>!words.includes(w));state.finished[id]=(state.finished[id]||[]).filter(w=>!words.includes(w));changed()});
+    $('lx-none').addEventListener('click',()=>{state.picks[state.book]=[];changed()});
+    function selectSentence(i){state.sentence=i;const id=state.readingBook+':'+state.articleIndex+':'+i;state.grammar=[...new Set([...state.grammar,id])];changed();}
+    function nextArticle(){clearTimeout(clickTimer);state.currentImport=null;state.articleIndex++;state.stage='reading';state.marked=[];state.sentence=0;}
+    function completeArticle(){if(state.stage!=='precision')return;const imp=state.currentImport;if(imp){const answers=imp.answers||{};const difficulty=$('lx-reader-difficulty').value;if(!difficulty||imp.questions.some((_,i)=>!Object.hasOwn(answers,i))){changed('请先完成理解题并选择难度。');return;}const score=imp.questions.reduce((n,q,i)=>n+Number(answers[i]===q.answer),0)/imp.questions.length;const count=(imp.sentences.map(s=>s[0]).join(' ').match(/[A-Za-z]+/g)||[]).length;const entry={difficulty,comprehension:score,markedRate:state.marked.length/Math.max(1,count),time:Date.now(),title:imp.title,source:'模型题答案未经审核'};state.readingFeedback=[...(state.readingFeedback||[]),entry].slice(-100);state.feedbackSinceAdjustment=(state.feedbackSinceAdjustment||0)+1;if(state.feedbackSinceAdjustment>=3){state.readingTarget=window.EnglishLearningEngine.adjust((state.readingTarget||state.level).replace('+',''),state.readingFeedback);state.feedbackSinceAdjustment=0;}imp.completed=true;imp.feedback=entry;}
+      const id=imp?'import:'+imp.id:state.readingBook+':'+state.articleIndex;if(imp)state.importedArticles=(state.importedArticles||[]).map(x=>x.id===imp.id?imp:x);state.articles=[...new Set([...state.articles,id])];state.completed++;logEvent('reading_completed');if(state.completed>=state.goal)state.stage='done';else nextArticle();changed();}
+    function round(key=state.source==='book'?'book-'+state.book:'reading'){
+      return state.rounds[key]??={later:[],count:{}};
+    }
+    function refill(queue,r){
+      if(queue.length<2&&r.later.length){
+        queue.push(...r.later);r.later=[];r.count={};
+      }
+    }
+    function rate(rating){
+      if(!['know','fuzzy','forgot'].includes(rating))return;
+      const queue=currentQueue(),size=queue.length,r=round(),word=queue.shift();
+      if(!word)return;
+      state.studied=[...new Set([...(state.studied||[]),word.toLowerCase()])];
+      const record=state.words[word]||{};
+      const old=record.srs||{interval:0,repetitions:0};
+      const interval=rating==='forgot'?1:rating==='fuzzy'?Math.max(1,Math.round(old.interval*1.2)):old.interval===0?1:old.interval===1?3:Math.max(3,Math.round(old.interval*2));
+      const now=Date.now();
+      state.words[word]={...record,book:state.source==='book'?state.book:record.book,rating,srs:{interval,repetitions:(old.repetitions||0)+1,last:now,due:now+interval*86400000}};
+      state.reviewHistory=[...(state.reviewHistory||[]),{word,rating,time:now}].slice(-500);
+      state.learningProfile=state.learningProfile||{};const stats=state.learningProfile.review||{know:0,fuzzy:0,forgot:0};stats[rating]++;state.learningProfile.review=stats;logEvent('review_recorded');
+      if(state.srsReview){if(!queue.length){state.srsReview=false;state.readingQueue=state.srsSavedQueue||[];delete state.srsSavedQueue;}changed('已安排下次复习。');return;}
+      if(rating==='know'){
+        delete r.count[word];
+        if(state.source==='book')removePick(word,'finished');
+      }else if(size<4){
+        queue.push(word);
+      }else{
+        const limit=rating==='forgot'?2:1;
+        const seen=r.count[word]||0;
+        if(seen>=limit)r.later.push(word);
+        else{
+          r.count[word]=seen+1;
+          queue.splice(rating==='forgot'?1:3,0,word);
+        }
+      }
+      refill(queue,r);
+      changed();
+      if(queue[0]===word&&!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches){
+        $('lx-active-word').animate?.([{opacity:0.15,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:300});
+      }
+    }
+    root.querySelectorAll('[data-main]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.main==='learn'){if(!state.level||state.quiz)return;state.view='reading'}state.main=b.dataset.main;changed();}));
+    root.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
+    root.querySelectorAll('[data-source]').forEach(b=>b.addEventListener('click',()=>{if(state.srsReview){state.readingQueue=state.srsSavedQueue||[];delete state.srsSavedQueue;state.srsReview=false;}state.source=b.dataset.source;changed();}));
+    root.querySelectorAll('[data-rating]').forEach(b=>b.addEventListener('click',()=>rate(b.dataset.rating)));
+    $('lx-start-book').addEventListener('click',startBook);
+    $('lx-reader-difficulty').addEventListener('change',()=>{if(state.currentImport){state.currentImport.difficulty=$('lx-reader-difficulty').value;changed();}});
+    $('lx-import-article').addEventListener('click',()=>{try{
+      if(!state.detail)throw Error('请先完成评估');const bundle=JSON.parse($('lx-import-data').value),incoming=bundle.request,raw=bundle.article;
+      if(!incoming||!raw||typeof incoming.topic!=='string')throw Error('需要 request 与 article');
+      const eng=window.EnglishLearningEngine,p=eng.profile(state.detail,[],Object.keys(state.words).filter(w=>state.words[w].reading));
+      p.target=(state.readingTarget||state.level).replace('+','');if(incoming.profile?.target!==p.target)throw Error('请求等级与当前阅读目标不一致，请重新生成请求');
+      const req={...incoming,profile:p},lex={};for(const level of eng.levels)for(const v of window.ENGLISH_VOCABULARY?.levels[level]||[]){const w=v.word.toLowerCase();if(!lex[w])lex[w]=level;}
+      const check=eng.check(req,raw,lex);if(check.status==='reject')throw Error(check.failures.join('；'));
+      const sentences=(raw.text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[]).map(s=>s.trim()).filter(Boolean).map(s=>{const x=Array.isArray(raw.sentences)?raw.sentences.find(v=>v.text===s):null;return [s,typeof x?.translation==='string'?x.translation:'未提供翻译，请向模型询问。',typeof x?.grammar==='string'?x.grammar:'未提供句子结构说明。'];});
+      if(!sentences.length)throw Error('无法拆分句子');const imp={id:String(Date.now())+'-'+Math.random().toString(36).slice(2),title:raw.title,deck:'模型生成；检查仅供人工复核',sentences,questions:raw.questions,answers:{},request:req,raw,check};
+      state.currentImport=imp;state.importedArticles=[...(state.importedArticles||[]),imp];state.stage='reading';state.sentence=0;state.marked=[];state.main='learn';state.view='reading';logEvent('article_imported');$('lx-import-result').textContent='已导入；请人工核查：'+check.warnings.join('；');changed('已尝试保存文章；自动检查不能证明适配。');
+    }catch(err){logEvent('article_import_failed');save();$('lx-import-result').textContent='导入失败：'+err.message;}});
+    $('lx-due-review').addEventListener('click',()=>{const due=dueWords();if(!due.length){changed('目前没有到期词汇。');return;}if(!state.srsReview)state.srsSavedQueue=[...state.readingQueue];state.srsReview=true;state.source='reading';state.readingQueue=due;state.readingStarted=true;changed('已载入到期词汇。');});
+
+    $('lx-change-reading-book').addEventListener('click',()=>{state.source='book';state.bookStarted=false;setView('vocabulary');});
+    $('lx-go-learning').addEventListener('click',()=>setView('reading'));
+    $('lx-back-books').addEventListener('click',()=>{if(state.source==='reading')setView('reading');else{state.bookStarted=false;changed();}});
+    $('lx-empty-action').addEventListener('click',()=>{if(state.source==='book'){state.bookStarted=false;changed();return;}if(readingDone()&&Object.values(state.words).some(w=>w.reading)&&!state.readingStarted){state.readingStarted=true;changed();}else setView('reading');});
+    $('lx-enter-precision').addEventListener('click',()=>{if(state.stage!=='reading')return;clearTimeout(clickTimer);state.stage='precision';selectSentence(0);});
+    $('lx-return-words').addEventListener('click',()=>{state.stage='reading';changed();});
+    $('lx-complete-article').addEventListener('click',completeArticle);
+    $('lx-prev-sentence').addEventListener('click',()=>selectSentence(Math.max(0,state.sentence-1)));
+    $('lx-next-sentence').addEventListener('click',()=>selectSentence(Math.min(article().sentences.length-1,state.sentence+1)));
+    $('lx-start-reading-words').addEventListener('click',()=>{state.source='reading';state.readingStarted=true;setView('vocabulary');});
+    $('lx-goal').addEventListener('change',()=>{const value=$('lx-goal').valueAsNumber;if(Number.isSafeInteger(value)&&value>0){state.goal=value;if(state.stage==='done'&&state.completed<state.goal)nextArticle();}changed();});
+    try{restore(JSON.parse(localStorage.getItem(STORAGE)||'null'));}catch(e){$('lx-status').textContent='读取学习记录失败，请检查浏览器存储设置。';} render();
+    let lastTick=Date.now(),lastAction=0,visible=true,dirty=0;
+    function tick(flush=false){
+      const now=Date.now(),delta=Math.max(0,Math.min(now,lastAction+120000)-lastTick);
+      if(visible&&!document.hidden&&lastAction&&delta>0&&now-lastTick<10000){
+        state.activeMs=(state.activeMs||0)+delta;
+        const start=new Date(lastTick),next=new Date(start.getFullYear(),start.getMonth(),start.getDate()+1);
+        const part=Math.min(delta,next.getTime()-lastTick),key=dayKey(start);
+        state.daily[key]=(state.daily[key]||0)+part;
+        if(delta>part)state.daily[dayKey(next)]=(state.daily[dayKey(next)]||0)+delta-part;
+        dirty+=delta;updateTime();
+      }
+      lastTick=now;
+      if(dirty&&(flush||dirty>=10000)){dirty=0;save()}
+    }
+    function resume(){tick();lastAction=Date.now()}
+    for(const type of ['pointerdown','keydown','wheel','input','touchmove'])root.addEventListener(type,resume,{capture:true,passive:true});
+    if(typeof IntersectionObserver!=='undefined'){
+      new IntersectionObserver(entries=>{tick(true);visible=entries[0].isIntersecting;if(!visible)lastAction=0}).observe(root);
+    }
+    document.addEventListener?.('visibilitychange',()=>{tick(true);if(document.hidden)lastAction=0});
+    window.addEventListener('pagehide',()=>tick(true));
+    window.addEventListener('blur',()=>{tick(true);lastAction=0});
+    window.setInterval?.(()=>tick(),1000);
+
+  })();
+  </script>
+</div>
+
+
+
+
+
+
+</body></html>

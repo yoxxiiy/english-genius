@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReadingAnswer",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "answer",
+    "example_sentence"
+  ],
+  "properties": {
+    "answer": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 150
+    },
+    "example_sentence": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 150
+    }
+  },
+  "description": "answer 与 example_sentence 合计不超过 150 个 Unicode 字符；example_sentence 仅包含一个英文例句，结构与问题针对的原句结构一致。"
+}
