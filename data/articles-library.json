@@ -1,0 +1,512 @@
+[
+  {
+    "id": "library-01",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "A1",
+      "topic": "日常生活",
+      "title": "A Rainy Morning",
+      "text": "Mia sees rain outside. She takes a blue umbrella. At school, her friend is wet. Mia shares her umbrella.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "What does Mia share?",
+          "options": [
+            "Her umbrella.",
+            "Her lunch.",
+            "Her book."
+          ],
+          "answer": 0,
+          "rationale": "最后一句说明她分享雨伞。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Mia sees rain outside.",
+          "translation": "米娅看到外面在下雨。",
+          "grammar": "sees 后接宾语 rain。"
+        },
+        {
+          "text": "She takes a blue umbrella.",
+          "translation": "她带上一把蓝色的雨伞。",
+          "grammar": "takes 是第三人称单数。"
+        },
+        {
+          "text": "At school, her friend is wet.",
+          "translation": "在学校，她的朋友淋湿了。",
+          "grammar": "At school 表示地点。"
+        },
+        {
+          "text": "Mia shares her umbrella.",
+          "translation": "米娅和朋友共用雨伞。",
+          "grammar": "shares 表示分享。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "library-02",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "A1",
+      "topic": "自然",
+      "title": "A Seed on the Window",
+      "text": "Tom puts a seed in a pot. He gives it water every day. Soon a small green leaf appears. Tom puts the pot near a window.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "What appears in the pot?",
+          "options": [
+            "A flower.",
+            "A leaf.",
+            "A bird."
+          ],
+          "answer": 1,
+          "rationale": "第三句提到一片叶子出现。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Tom puts a seed in a pot.",
+          "translation": "汤姆把一颗种子放进花盆。",
+          "grammar": "puts ... in 表示放入。"
+        },
+        {
+          "text": "He gives it water every day.",
+          "translation": "他每天给它浇水。",
+          "grammar": "every day 表示频率。"
+        },
+        {
+          "text": "Soon a small green leaf appears.",
+          "translation": "不久，一片绿色的小叶子出现了。",
+          "grammar": "a small green leaf 是主语。"
+        },
+        {
+          "text": "Tom puts the pot near a window.",
+          "translation": "汤姆把花盆放在窗户附近。",
+          "grammar": "near 表示位置。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "library-03",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "A2",
+      "topic": "社区生活",
+      "title": "The Library Table",
+      "text": "Nina visits the library after school. She wants a quiet place to finish a drawing. All the tables are full, but a student offers her a seat. They work quietly until the library closes.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Nina visit the library?",
+          "options": [
+            "To finish a drawing.",
+            "To buy a table.",
+            "To meet a teacher."
+          ],
+          "answer": 0,
+          "rationale": "第二句说明她想完成画作。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Nina visits the library after school.",
+          "translation": "妮娜放学后去图书馆。",
+          "grammar": "after school 是时间状语。"
+        },
+        {
+          "text": "She wants a quiet place to finish a drawing.",
+          "translation": "她想找个安静的地方完成画作。",
+          "grammar": "to finish 表示目的。"
+        },
+        {
+          "text": "All the tables are full, but a student offers her a seat.",
+          "translation": "桌子都坐满了，但一位学生给她让了个座位。",
+          "grammar": "but 连接转折。"
+        },
+        {
+          "text": "They work quietly until the library closes.",
+          "translation": "他们安静地学习，直到图书馆关门。",
+          "grammar": "until 引导时间从句。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "library-04",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "A2",
+      "topic": "科技",
+      "title": "A Phone for the Garden",
+      "text": "A school garden has a small sensor in the soil. The sensor sends information to a phone. When the soil is dry, students can see a message. They check the plants before adding water.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "What tells students the soil is dry?",
+          "options": [
+            "A phone message.",
+            "A school bell.",
+            "A paper map."
+          ],
+          "answer": 0,
+          "rationale": "第三句说明手机显示提示。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A school garden has a small sensor in the soil.",
+          "translation": "学校花园的土壤里有一个小传感器。",
+          "grammar": "in the soil 表示位置。"
+        },
+        {
+          "text": "The sensor sends information to a phone.",
+          "translation": "传感器把信息发送到手机。",
+          "grammar": "send ... to 表示发送给。"
+        },
+        {
+          "text": "When the soil is dry, students can see a message.",
+          "translation": "土壤干燥时，学生可以看到提示。",
+          "grammar": "When 引导时间状语从句。"
+        },
+        {
+          "text": "They check the plants before adding water.",
+          "translation": "浇水之前，他们会检查植物。",
+          "grammar": "before 后接动名词。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "library-05",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "B1",
+      "topic": "社区文化",
+      "title": "The Repair Afternoon",
+      "text": "Once a month, a community center opens its doors to people with broken household items. Volunteers help visitors examine a lamp or a bicycle before deciding whether it can be repaired. The visitors learn simple skills while the volunteers explain what they are doing. Not every object can be saved, but the meetings give people a reason to share knowledge.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "What happens at the center?",
+          "options": [
+            "People learn while attempting repairs.",
+            "All broken objects are replaced.",
+            "Visitors sell new bicycles."
+          ],
+          "answer": 0,
+          "rationale": "志愿者尝试修理并分享技能。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Once a month, a community center opens its doors to people with broken household items.",
+          "translation": "社区中心每月一次接待带着坏掉家用物品的人。",
+          "grammar": "with broken household items 修饰 people。"
+        },
+        {
+          "text": "Volunteers help visitors examine a lamp or a bicycle before deciding whether it can be repaired.",
+          "translation": "志愿者帮助来访者检查台灯或自行车，再决定能否修理。",
+          "grammar": "whether 引导宾语从句。"
+        },
+        {
+          "text": "The visitors learn simple skills while the volunteers explain what they are doing.",
+          "translation": "志愿者解释操作过程时，来访者也学到简单技能。",
+          "grammar": "while 引导同时发生的动作。"
+        },
+        {
+          "text": "Not every object can be saved, but the meetings give people a reason to share knowledge.",
+          "translation": "并非所有物品都能修好，但这些聚会让人们有机会分享知识。",
+          "grammar": "not every 表示部分否定。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "library-06",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "B1",
+      "topic": "科普",
+      "title": "Listening to the River",
+      "text": "A group of students records sounds beside a river at the same time each week. They hope to notice changes in birdsong as the seasons move from spring to summer. A noisy road sometimes makes the recordings difficult to compare. Instead of drawing a quick conclusion, the group writes down the conditions of each visit.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the group record visit conditions?",
+          "options": [
+            "To help interpret differences in recordings.",
+            "To make the road quieter.",
+            "To identify every bird immediately."
+          ],
+          "answer": 0,
+          "rationale": "记录条件有助于解释录音差异。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A group of students records sounds beside a river at the same time each week.",
+          "translation": "一组学生每周在同一时间记录河边声音。",
+          "grammar": "at the same time 表示时间一致。"
+        },
+        {
+          "text": "They hope to notice changes in birdsong as the seasons move from spring to summer.",
+          "translation": "他们希望注意到春夏交替时鸟鸣的变化。",
+          "grammar": "as 引导时间从句。"
+        },
+        {
+          "text": "A noisy road sometimes makes the recordings difficult to compare.",
+          "translation": "嘈杂的道路有时让录音难以比较。",
+          "grammar": "make 加宾语和形容词补语。"
+        },
+        {
+          "text": "Instead of drawing a quick conclusion, the group writes down the conditions of each visit.",
+          "translation": "小组没有急于下结论，而是记录每次到访的条件。",
+          "grammar": "Instead of 后接动名词。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "library-07",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "B2",
+      "topic": "数字技术",
+      "title": "A Map with Missing Streets",
+      "text": "A volunteer mapping group noticed that its digital map contained fewer details in neighborhoods where residents had limited internet access. The gap did not necessarily mean that those neighborhoods had fewer useful services. It could also reflect who had the time and tools to contribute information. The group began working with local organizations, although it knew that a more complete map would still require regular review.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "What is one possible explanation for the gap?",
+          "options": [
+            "Unequal opportunities to contribute data.",
+            "Proof that no services exist.",
+            "A decision to remove all streets."
+          ],
+          "answer": 0,
+          "rationale": "第三句提出参与资源不均的可能性。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A volunteer mapping group noticed that its digital map contained fewer details in neighborhoods where residents had limited internet access.",
+          "translation": "一个志愿绘图小组发现，网络接入有限的社区在数字地图上的细节较少。",
+          "grammar": "where 引导定语从句。"
+        },
+        {
+          "text": "The gap did not necessarily mean that those neighborhoods had fewer useful services.",
+          "translation": "这种缺口并不一定意味着这些社区的实用服务更少。",
+          "grammar": "not necessarily 表示不一定。"
+        },
+        {
+          "text": "It could also reflect who had the time and tools to contribute information.",
+          "translation": "它也可能反映哪些人有时间和工具来提供信息。",
+          "grammar": "who 引导宾语从句。"
+        },
+        {
+          "text": "The group began working with local organizations, although it knew that a more complete map would still require regular review.",
+          "translation": "小组开始与当地组织合作，尽管他们知道更完整的地图仍需定期审查。",
+          "grammar": "although 引导让步从句。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "library-08",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "B2",
+      "topic": "文化",
+      "title": "The Museum Label",
+      "text": "A museum invited visitors to write short responses beside an exhibition about a local market. Some remembered the market as a meeting place, while others recalled the long hours worked there. The contrasting accounts did not settle which memory was correct. Instead, they encouraged readers to consider how the same place can carry different meanings.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "What did the contrasting accounts encourage?",
+          "options": [
+            "Considering different meanings of one place.",
+            "Choosing one memory as the only truth.",
+            "Closing the market immediately."
+          ],
+          "answer": 0,
+          "rationale": "最后一句说明它们鼓励思考不同意义。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A museum invited visitors to write short responses beside an exhibition about a local market.",
+          "translation": "一家博物馆邀请参观者在关于当地市场的展览旁写下简短回应。",
+          "grammar": "invited visitors to write 表示邀请某人写。"
+        },
+        {
+          "text": "Some remembered the market as a meeting place, while others recalled the long hours worked there.",
+          "translation": "有人记得市场是聚会场所，另一些人则想起在那里工作的漫长时间。",
+          "grammar": "while 对照不同记忆。"
+        },
+        {
+          "text": "The contrasting accounts did not settle which memory was correct.",
+          "translation": "这些相互对照的叙述并未确定哪种记忆才正确。",
+          "grammar": "which 引导宾语从句。"
+        },
+        {
+          "text": "Instead, they encouraged readers to consider how the same place can carry different meanings.",
+          "translation": "相反，它们促使读者思考同一地点如何承载不同意义。",
+          "grammar": "how 引导宾语从句。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "library-09",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "C1",
+      "topic": "城市研究",
+      "title": "Measuring a Quiet Street",
+      "text": "A city reported that traffic noise had fallen after it redesigned a residential street, a result that initially seemed to vindicate the project. Yet the measurements had been taken during a period when nearby construction had diverted buses elsewhere. Without comparable observations after the buses returned, the extent to which the redesign itself caused the change remained uncertain. The researchers therefore recommended continued monitoring rather than treating the initial finding as conclusive.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "Why was continued monitoring recommended?",
+          "options": [
+            "The noise change might have another cause.",
+            "The buses had never changed routes.",
+            "The initial measurements proved causation."
+          ],
+          "answer": 0,
+          "rationale": "公交改道可能影响噪声，尚不能确定因果。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A city reported that traffic noise had fallen after it redesigned a residential street, a result that initially seemed to vindicate the project.",
+          "translation": "一座城市报告住宅街道改造后交通噪声下降，这一结果起初似乎证明项目成功。",
+          "grammar": "that 从句修饰 result。"
+        },
+        {
+          "text": "Yet the measurements had been taken during a period when nearby construction had diverted buses elsewhere.",
+          "translation": "然而，测量期间附近施工已将公交车改道。",
+          "grammar": "when 从句限定时期，过去完成时表示更早发生。"
+        },
+        {
+          "text": "Without comparable observations after the buses returned, the extent to which the redesign itself caused the change remained uncertain.",
+          "translation": "由于缺少公交车返回后的可比观测，改造本身造成变化的程度仍不确定。",
+          "grammar": "the extent to which 引导程度相关从句。"
+        },
+        {
+          "text": "The researchers therefore recommended continued monitoring rather than treating the initial finding as conclusive.",
+          "translation": "因此研究人员建议持续监测，而不是把初步发现视为定论。",
+          "grammar": "rather than 表示取舍。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "library-10",
+    "source": "原创练习材料",
+    "review": "待独立审核",
+    "version": 1,
+    "article": {
+      "protocol": "english-genius/1",
+      "kind": "article",
+      "targetLevel": "C1",
+      "topic": "文化与历史",
+      "title": "An Archive of Small Decisions",
+      "text": "A neighborhood archive collected letters about a proposed public garden, expecting to find a straightforward disagreement between supporters and opponents. Instead, several writers supported the garden in principle while questioning who would maintain it after funding ended. Their letters suggest that a stated objection may concern the conditions of a proposal rather than its underlying purpose. Even so, the archive cannot establish how representative these correspondents were, since many residents left no written record.",
+      "grammarNotes": [
+        "原创练习材料，等级为试验性标注。"
+      ],
+      "questions": [
+        {
+          "prompt": "What limitation does the archive acknowledge?",
+          "options": [
+            "The writers may not represent all residents.",
+            "Every resident submitted a letter.",
+            "The garden was never proposed."
+          ],
+          "answer": 0,
+          "rationale": "最后一句指出未留下记录者的意见未知。"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A neighborhood archive collected letters about a proposed public garden, expecting to find a straightforward disagreement between supporters and opponents.",
+          "translation": "社区档案馆收集了关于拟建公共花园的信件，原以为会看到支持者与反对者之间直接的分歧。",
+          "grammar": "expecting 短语说明伴随预期。"
+        },
+        {
+          "text": "Instead, several writers supported the garden in principle while questioning who would maintain it after funding ended.",
+          "translation": "结果，一些写信者原则上支持花园，却质疑资金结束后谁来维护。",
+          "grammar": "while 表示让步式对照。"
+        },
+        {
+          "text": "Their letters suggest that a stated objection may concern the conditions of a proposal rather than its underlying purpose.",
+          "translation": "他们的信表明，公开表达的异议可能针对方案的实施条件，而非根本目的。",
+          "grammar": "that 引导宾语从句，rather than 表对比。"
+        },
+        {
+          "text": "Even so, the archive cannot establish how representative these correspondents were, since many residents left no written record.",
+          "translation": "即便如此，档案也无法确定这些通信者有多大代表性，因为许多居民没有留下书面记录。",
+          "grammar": "since 引导原因从句。"
+        }
+      ]
+    }
+  }
+]

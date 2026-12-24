@@ -4,5 +4,8 @@
 导入.json
 .DS_Store
 Thumbs.db
+.env
+.env.*
 /英语小天才-Gemini*.md
 /英语小天才-全部源码.zip
+/github-preview/

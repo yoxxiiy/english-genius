@@ -4,6 +4,12 @@
 
 在项目目录执行 `node local-server.cjs`，然后在同一台机器的浏览器打开 `http://127.0.0.1:18765/`；保持终端运行。若该端口已被占用，先排查占用，不要终止不明进程。此服务仅绑定本机，且只提供开发页面及其词表数据。
 
+完成评估后可在「今日阅读」输入话题并点击「AI 生成今日文章」。如果填写直连 Key，本机服务将请求发送到指定的 OpenAI 兼容服务；否则优先使用服务进程的 `LLM_API_KEY` 等环境变量，再回退到已安装并登录的 Codex CLI。浏览器 Key 保存于同源本地存储，可在面板清除；环境变量不会随之清除。不要在不信任的设备上保存密钥。具体配置和隐私边界见 README。
+
+模型须提供逐句翻译与简短语法解析，内容仍需人工核查。网络、账户、模型能力或额度不足时可使用下面的手动方式；通过 `file:` 打开页面不能使用本机接口。输出在导入前做格式和有限的难度代理检查，警告不能证明适配或评估有效性。生成耗时受网络、输出长度和模型影响，不能保证 2–5 秒完成。
+
+## 手动交接备用
+
 在项目目录运行：
 
 ```powershell
@@ -30,4 +36,4 @@ node -e "const f=require('node:fs');f.writeFileSync('导入.json',JSON.stringify
 
 `node model-adapter.mjs <网关URL> 请求.json` 会向用户自行提供的网关 POST 原样 `english-genius/1` 请求，网关必须返回符合上述 article 格式的 JSON；成功时输出可直接粘贴到网页的包含 request、article、check 的 JSON。非本机网关要求 HTTPS，禁止重定向，有超时和响应大小限制。若网关要求 Bearer 认证，用户可自行在进程环境设置 `ENGLISH_GENIUS_GATEWAY_TOKEN`；代码不创建或保存凭据。不要向不信任的网关发送画像。该接口不等同于 OpenAI、ChatGPT 或任何具体模型厂商的 API，必须由用户实现或选择符合协议的网关，尚未与真实网关联调。调用失败时先检查网关可用性、协议及 JSON；不会自动重试。
 
-Codex 使用者可将 `skills/english-genius` 文件夹复制到其 Codex skills 目录，并按当前 Codex 版本的 Skill 发现方式调用 `$english-genius`。本项目并未安装它。该 Skill 可以作为可复制指令供其他模型参考，但不是可直接上传即自动接通的 GPT 包。ChatGPT 对旧版自定义 GPT 的创建、迁移和停用有账户及时间限制；以 OpenAI 当前文档及账户界面为准。任何连接都需要自行配置并验证，本项目没有做这一步。
+Codex 使用者可将整个 `skills/english-genius` 文件夹复制到 `~/.codex/skills/english-genius`，新建 Codex 会话后使用 `$english-genius` 调用。新会话减少当前对话历史，但不保证配置、记忆或其他上下文完全隔离。该 Skill 不是可直接上传即自动接通的 GPT 包；其他模型兼容性需单独验证。

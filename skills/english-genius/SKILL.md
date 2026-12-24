@@ -11,7 +11,7 @@ description: Guide English reading practice with an experimental learner profile
 
 请用户提供经本人同意分享的评估区间、词汇与语法表现、兴趣和希望练习的生词；信息不足时直接询问，不推测缺失的评估结果。生成难度从区间低端起步。根据画像和话题控制词汇、句法与篇幅，避免为使用生词牺牲自然度。提供短文、理解选择题、答案及理由；生成的答案仅供学习，不能作为经过审核的客观测评答案。
 
-当收到 `english-genius/1` 的 `article-request` JSON 时，按请求中的 target 和 topic 返回 JSON，字段为 `protocol`（原值）、`kind`（`article`）、`targetLevel`、`topic`、`title`、`text`、`grammarNotes`（字符串数组）和 `questions`（非空数组，每题含字符串 prompt、字符串数组 options、从 0 开始的正确选项整数下标 answer、字符串 rationale）。另提供 `sentences` 数组，每项含原句 `text`、中文 `translation` 和语法分析 `grammar`；原句须与正文一字不差。不要添加代码块外的说明。仅字段相同不能证明真实匹配。
+当收到 `english-genius/1` 的 `article-request` JSON 时，按请求中的 target 和 topic 返回 JSON，字段为 `protocol`（原值）、`kind`（`article`）、`targetLevel`、`topic`、`title`、`text`、`grammarNotes`（字符串数组）和 `questions`（非空数组，每题含字符串 prompt、字符串数组 options、从 0 开始的正确选项整数下标 answer、字符串 rationale）。提供非空 `sentences` 数组，每项含原句 `text`、中文 `translation` 和简短语法分析 `grammar`，并按顺序覆盖全部原句，原句须与正文一字不差。不要添加代码块外的说明。仅字段相同不能证明真实匹配。
 
 文章需经本地工具检查并提示人工复核：长度、词表覆盖、目标词级比例及句长只是一组有限代理指标，不能可靠判定词义、语法、兴趣相关性或读者是否适合。若检查拒绝或提示不符，参考具体问题修改再交给工具重检；仍有问题则告诉用户并请用户决定是否调整条件。不得捏造已运行检查。
 

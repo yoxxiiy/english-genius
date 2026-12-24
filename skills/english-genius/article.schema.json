@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol", "kind", "targetLevel", "topic", "title", "text", "grammarNotes", "questions", "sentences"],
+  "properties": {
+    "protocol": {"type": "string", "enum": ["english-genius/1"]},
+    "kind": {"type": "string", "enum": ["article"]},
+    "targetLevel": {"type": "string", "enum": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+    "topic": {"type": "string"},
+    "title": {"type": "string"},
+    "text": {"type": "string"},
+    "grammarNotes": {"type": "array", "items": {"type": "string"}},
+    "questions": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["prompt", "options", "answer", "rationale"],
+      "properties": {
+        "prompt": {"type": "string"},
+        "options": {"type": "array", "items": {"type": "string"}},
+        "answer": {"type": "integer"},
+        "rationale": {"type": "string", "description": "一句简短中文解释"}
+      }
+    }},
+    "sentences": {"type": "array", "minItems": 1, "description": "逐句解析须覆盖全部原句。", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["text", "translation", "grammar"],
+      "properties": {"text": {"type": "string"}, "translation": {"type": "string"}, "grammar": {"type": "string"}}
+    }}
+  }
+}
