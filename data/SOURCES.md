@@ -19,3 +19,7 @@ File: octanove-vocabulary-profile-c1c2-1.0.csv. Reproduced from the source as a 
 ## Dataset limitations
 
 Neither source provides complete Chinese definitions, learner-specific pronunciations, grade-level Chinese curriculum mappings, nor verified CET, IELTS, or TOEFL exam membership. Word-level assignments are context and sense dependent and do not themselves validate a learner's overall language level.
+
+## ECDICT English–Chinese definitions
+
+`dictionary-data.js` contains selected translations from ECDICT, Copyright (c) 2025 Linwei, distributed under the MIT license; see `ECDICT-LICENSE.txt`. Source: https://github.com/skywind3000/ECDICT (ecdict.csv, retrieved 2026-12-24; source file SHA-256 d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc). Entries were selected by matching existing vocabulary and built-in article tokens; up to three Chinese definition lines are retained. Meanings are general dictionary senses, not automatically verified for the sentence. Words outside this subset may have no definition.

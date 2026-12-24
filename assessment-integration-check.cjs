@@ -22,7 +22,7 @@ function boot(failSave=false){
  for(const token of raw.match(/<[^>]+>|[^<]+/g)){if(token.startsWith('</')){stack.pop();continue}if(token.startsWith('<')){const m=token.match(/^<([\w-]+)/);if(!m)continue;const e=new E(m[1]);for(const a of token.matchAll(/([\w-]+)="([^"]*)"/g))e.setAttribute(a[1],a[2]);e.hidden=/\shidden(?:\s|>)/.test(token);stack.at(-1).append(e);if(!['input','br','hr','meta'].includes(e.tag))stack.push(e)}else stack.at(-1).append(token)}
  const window={addEventListener(){},setInterval(){}},localStorage={getItem:k=>mem[k]||null,setItem:(k,v)=>{if(failSave)throw Error('denied');mem[k]=v}};
  const ctx={document:{hidden:false,getElementById:id=>outer.querySelector('#'+id),createElement:t=>new E(t),createTextNode:t=>t},localStorage,window,clearTimeout(){},setTimeout(){return 1},console};
- vm.createContext(ctx);vm.runInContext(dataset,ctx);ctx.ENGLISH_VOCABULARY=window.ENGLISH_VOCABULARY;
+ vm.createContext(ctx);vm.runInContext(dataset,ctx);vm.runInContext(fs.readFileSync(path.join(__dirname,'data/dictionary-data.js'),'utf8'),ctx);ctx.ENGLISH_VOCABULARY=window.ENGLISH_VOCABULARY;
  const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
  assert.equal(scripts.length,2);vm.runInContext(scripts[0][1],ctx);ctx.EnglishAssessment=window.EnglishAssessment;vm.runInContext(scripts[1][1],ctx);
  const root=outer.querySelector('#lexicon-integration-preview'),q=id=>root.querySelector('#'+id),all=s=>root.querySelectorAll(s),click=id=>q(id).fire('click');
