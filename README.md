@@ -47,7 +47,7 @@ node local-server.cjs
    node -e "const c=require('node:child_process'),f=require('node:fs');f.writeFileSync('请求.json',c.execFileSync(process.execPath,['handoff.cjs','request','记录.json','科技与生活']))"
    ```
 
-2. 请助手读取 Skill 和 `请求.json`，生成符合 `english-genius/1` 的文章对象，保存为 UTF-8、无 BOM 的 `文章.json`。不要用旧服务端的 `server/reading-package.schema.json` 代替这一协议。
+2. 请助手读取 Skill 和 `请求.json`，生成符合 `english-genius/1` 的文章对象，保存为 UTF-8、无 BOM 的 `文章.json`。请以该 Skill 定义的协议为准。
 3. 运行 `node handoff.cjs check 请求.json 文章.json`。`reject` 表示格式或字段未通过；`review` 只表示未触发硬性拒绝，**不是质量通过或适配性证明**。核查警告，必要时修改文章并重新检查。
 4. 网页「导入模型文章」需要包含 `request` 和 `article` 两个对象的 JSON，而不是单独粘贴 `文章.json`。可生成一个便于复制的文件：
 
@@ -68,9 +68,9 @@ node assessment-integration-check.cjs
 node test-vocabulary.cjs
 ```
 
-这些检查使用模拟数据，不代替真实模型、真实浏览器或真实读者验证。未完成事项见 [DEVELOPMENT-STATUS.md](DEVELOPMENT-STATUS.md)，审核及试测材料见 [真人审核与试测指南.md](真人审核与试测指南.md)。
+这些检查使用模拟数据，不代替真实模型、真实浏览器或真实读者验证。评估题目和模型生成内容仍需独立审核，评分与难度规则仍需真实读者试测和校准。
 
-维护脚本位于 `tools/`：在项目根目录运行 `node tools/sync-assessment.cjs` 或 `node tools/sync-learning.cjs`，可将相应模块同步到页面；`node tools/make-review.cjs` 生成待审核题目表。同步脚本会修改 `index.html`，审核表生成脚本会覆盖同名表，请先保存已有内容。`server/` 是保留了现存测试和配置的旧服务草稿，未接入当前网页，不能作为已验证的在线服务。
+维护脚本位于 `tools/`：在项目根目录运行 `node tools/sync-assessment.cjs` 或 `node tools/sync-learning.cjs`，可将相应模块同步到页面；`node tools/make-review.cjs` 生成待审核题目表。同步脚本会修改 `index.html`，审核表生成脚本会覆盖同名表，请先保存已有内容。
 
 词表来源与使用条件见 [data/SOURCES.md](data/SOURCES.md)：CEFR-J 需按来源要求署名；Octanove C1/C2 使用 CC BY-SA 4.0。它们不等于官方考试词书。
 

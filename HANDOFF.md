@@ -16,7 +16,7 @@
 node -e "const c=require('node:child_process'),f=require('node:fs');f.writeFileSync('请求.json',c.execFileSync(process.execPath,['handoff.cjs','request','记录.json','猫']))"
 ```
 
-明确要求 Codex 读取 `skills/english-genius/SKILL.md`，或将其中要求交给用户选择的其他模型；不要假定其他助手能自动识别该 Skill。提供 `请求.json`，将模型返回的 `english-genius/1` 文章对象保存为 UTF-8、无 BOM 的 `文章.json`（不要包括 Markdown 代码围栏）。旧的 `server/reading-package.schema.json` 属于另一种协议，不是网页导入格式。然后执行：
+明确要求 Codex 读取 `skills/english-genius/SKILL.md`，或将其中要求交给用户选择的其他模型；不要假定其他助手能自动识别该 Skill。提供 `请求.json`，将模型返回的 `english-genius/1` 文章对象保存为 UTF-8、无 BOM 的 `文章.json`（不要包括 Markdown 代码围栏）。网页导入遵循 Skill 中定义的 `english-genius/1` 协议。然后执行：
 
 ```powershell
 node handoff.cjs check 请求.json 文章.json
